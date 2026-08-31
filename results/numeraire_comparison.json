@@ -1,0 +1,154 @@
+{
+  "weighting": "vw",
+  "min_firms": 2,
+  "min_coverage": 0.25,
+  "nw_lag": 3,
+  "min_cells_per_month": 30,
+  "question": "does the customer coefficient survive denominating the returns AND the network signal in local currency, on the cell-months both panels share?",
+  "regimes": {
+    "fe": {
+      "n_usd": 332192,
+      "n_local": 330514,
+      "n_common": 330514,
+      "usd_full": {
+        "foi_up": {
+          "mean": 0.02852554447438525,
+          "se": 0.020832837317781308,
+          "t": 1.3692587351046053
+        },
+        "foi_do": {
+          "mean": 0.06356015256955284,
+          "se": 0.012080351929039737,
+          "t": 5.261448751071709
+        }
+      },
+      "local_full": {
+        "foi_up": {
+          "mean": 0.03832714996250705,
+          "se": 0.019800363257782377,
+          "t": 1.935679131919101
+        },
+        "foi_do": {
+          "mean": 0.06785062770921939,
+          "se": 0.012643812907513605,
+          "t": 5.366310637900933
+        }
+      },
+      "usd_same": {
+        "foi_up": {
+          "mean": 0.03173739458983175,
+          "se": 0.02076887278854141,
+          "t": 1.528123115441387
+        },
+        "foi_do": {
+          "mean": 0.06048024188436282,
+          "se": 0.012056925919171462,
+          "t": 5.016224059915179
+        }
+      },
+      "local_same": {
+        "foi_up": {
+          "mean": 0.03832714996250705,
+          "se": 0.019800363257782377,
+          "t": 1.935679131919101
+        },
+        "foi_do": {
+          "mean": 0.06785062770921939,
+          "se": 0.012643812907513605,
+          "t": 5.366310637900933
+        }
+      },
+      "foi_do_change_same_sample": 0.12186435760208458,
+      "foi_do_difference_same_sample": 0.007370385824856565,
+      "usd_same_obs": 328988,
+      "local_same_obs": 328988
+    },
+    "fe_industry_fe": {
+      "n_usd": 332192,
+      "n_local": 330514,
+      "n_common": 330514,
+      "usd_full": {
+        "foi_up": {
+          "mean": -0.01592113420243205,
+          "se": 0.020134942134604154,
+          "t": -0.7907216269109508
+        },
+        "foi_do": {
+          "mean": 0.02434554278749107,
+          "se": 0.014085429536135676,
+          "t": 1.7284203314519755
+        }
+      },
+      "local_full": {
+        "foi_up": {
+          "mean": -0.004404024486807861,
+          "se": 0.019583684955294986,
+          "t": -0.22488231897424965
+        },
+        "foi_do": {
+          "mean": 0.030591342708672604,
+          "se": 0.014134728247304232,
+          "t": 2.1642681892032107
+        }
+      },
+      "usd_same": {
+        "foi_up": {
+          "mean": -0.014303307536777929,
+          "se": 0.020547546286585217,
+          "t": -0.6961078143970925
+        },
+        "foi_do": {
+          "mean": 0.02230430900496228,
+          "se": 0.013728687774419782,
+          "t": 1.6246497386677534
+        }
+      },
+      "local_same": {
+        "foi_up": {
+          "mean": -0.004404024486807861,
+          "se": 0.019583684955294986,
+          "t": -0.22488231897424965
+        },
+        "foi_do": {
+          "mean": 0.030591342708672604,
+          "se": 0.014134728247304232,
+          "t": 2.1642681892032107
+        }
+      },
+      "foi_do_change_same_sample": 0.3715440680931483,
+      "foi_do_difference_same_sample": 0.008287033703710325,
+      "usd_same_obs": 330514,
+      "local_same_obs": 330514
+    }
+  },
+  "verdict": "fe: on the 328,988 shared cell-months the two fits actually used - 330,514 intersect, and the country effect drops singleton country-months from both - foi_do is 0.0605 (t 5.02) in USD and 0.0679 (t 5.37) in local currency - both clear 1.96; stripping the currency moves it +12.2%  |  fe_industry_fe: on the 330,514 shared cell-months the two fits actually used - 330,514 intersect, and the country effect drops singleton country-months from both - foi_do is 0.0223 (t 1.62) in USD and 0.0306 (t 2.16) in local currency - only the LOCAL one clears 1.96; stripping the currency moves it +37.2%",
+  "_provenance": {
+    "script": "numeraire_comparison.py",
+    "script_sha256": "ca7dcc3a4bfa7420",
+    "written_at": "2026-08-31T15:15:58",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-31T14:31:09",
+        "sha256": "e02dbc01e33615f0"
+      },
+      "portfolio_month__numeraire=local.csv.gz": {
+        "bytes": 10278720,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "1ca3ac6e186fb0a2"
+      },
+      "network_signal__numeraire=local.csv.gz": {
+        "bytes": 79830914,
+        "mtime": "2026-08-31T14:31:10",
+        "sha256": "ff78885440303ae7"
+      }
+    }
+  },
+  "variant": null
+}

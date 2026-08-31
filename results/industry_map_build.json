@@ -1,0 +1,17 @@
+{
+  "pairs_a": 1653,
+  "pairs_b": 1653,
+  "naics_both_files": 1057,
+  "naics_identical": 1057,
+  "agreement_rate": 1.0,
+  "agreement_is_tautological": true,
+  "agreement_note": "the two Census files are the same correspondence column-swapped - 1,652 identical (ISIC, NAICS) pairs, verified, with none on either side alone. This rate cannot be evidence of correctness.",
+  "resolution": {
+    "both_agree": 911,
+    "ambiguous": 146
+  },
+  "prefix_entries": 849,
+  "prefix_refused_ambiguous_child": 282,
+  "prefix_refused_split": 12,
+  "disagreements": {}
+}

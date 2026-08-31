@@ -1,0 +1,5 @@
+file,bytes,sha256,url,fetched_at,acquired
+Readme_tnic2.txt,11559,557cca520f2025553ff1cf3a3d78bc1c86d2ac141fd698f761935a5f0b5d1e6e,https://hobergphillips.tuck.dartmouth.edu/idata/Readme_tnic2.txt,2026-08-20T16:34:53,automated fetch
+Readme_tnic3.txt,11199,e91ffe44a64f4aecbce72135fc7c68d3262fe3e783ff51fde488e71aa8c0af65,https://hobergphillips.tuck.dartmouth.edu/idata/Readme_tnic3.txt,2026-08-20T16:34:22,automated fetch
+tnic2_data.zip,254536464,dfae8ea6b16acc414b1dcdb3bffc59f949f694569a4a5bbc03ad49e9f434da06,https://hobergphillips.tuck.dartmouth.edu/idata/tnic2_data.zip,2026-08-20T16:34:52,automated fetch
+tnic3_data.zip,151403342,58d9d6b0a9dff3ddfa4f35e6fc780bf9e7f72955c66fbe33587c7265cce7cddf,https://hobergphillips.tuck.dartmouth.edu/idata/tnic3_data.zip,2026-08-20T16:34:21,automated fetch

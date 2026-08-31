@@ -1,0 +1,6 @@
+file,bytes,sha256,url,fetched_at,acquired
+pit_crsp_names.csv.gz,1320863,ca40ea6267bff026240914225ad5509892f8fa388f88f5d5a918373cb72aab8b,wrds://crsp.stocknames,2026-08-23T17:34:10,WRDS extract
+pit_gics.csv.gz,1075657,24ee3b3b76ce1f53d9946d2103c58446d17c8622730ce46b642f9ac6ba4f30dd,wrds://comp.co_hgic+comp.g_co_hgic,2026-08-23T17:34:03,WRDS extract
+pit_history.csv.gz,4533520,2ae7ce9923df497d805bd775f9803ab954aa94d367bf7f9ac12661231c9227e8,wrds://comp.funda+comp.g_funda,2026-08-24T00:28:25,WRDS extract
+segments.csv.gz,26391245,098ec7418c1798aa5bdee8792de9307905aa824f38d467591b4174146a719501,wrds://compseg.wrds_segmerged,2026-08-22T19:21:29,WRDS extract
+universe.csv.gz,28215300,7937561a1bb9e33a23a8a1410197415a3cc58bc7b226dcaff504dcd91026cac7,wrds://comp.security+company,2026-08-22T14:51:49,WRDS extract

@@ -1,0 +1,22 @@
+# Phase 0 — data collection
+wrds>=3.2.0
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0
+requests>=2.31
+httpx[http2]>=0.27
+tqdm>=4.66
+
+# Later phases
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.8
+pyflakes>=3.0        # check_repo.py check [7]: undefined names
+xlrd>=2.0            # legacy .xls Census concordances (SIC chain)
+openpyxl>=3.1        # .xlsx Census concordances. build_industry_map.py imports
+                     # it at module level and build_sic_map.py needs it for
+                     # 2012_to_2017_NAICS.xlsx, which is step [3/6] of
+                     # run_pit.ps1 - so a fresh clone that installed only this
+                     # file died with ModuleNotFoundError on a documented
+                     # command. pandas declares openpyxl only under its
+                     # `excel` extra, and line 3 pins plain pandas. DEF-093.

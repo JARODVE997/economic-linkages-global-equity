@@ -1,0 +1,638 @@
+{
+  "component": "foi_do",
+  "weighting": "vw",
+  "min_firms": 2,
+  "min_coverage": 0.25,
+  "min_cap_pct": 0.0,
+  "costs_bps": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "gross_notional": 1.0,
+  "turnover_convention": "one-way notional traded per unit of gross exposure; a full liquidation and re-establishment is 2.0",
+  "by_neutralisation": {
+    "raw": {
+      "label": "raw",
+      "months": 347,
+      "nw_lag": 3,
+      "gross_mean_monthly": 0.0035597279252681043,
+      "gross_ann_return": 0.04271673510321725,
+      "gross_ann_vol": 0.04680732237548841,
+      "gross_sharpe": 0.9126079625008998,
+      "t_stat": 4.0141374073760465,
+      "mean_traded_notional": 1.3396837559293648,
+      "ann_turnover_x": 16.07620507115238,
+      "breakeven_cost_bps": 26.571404702885655,
+      "mean_cells": 987.1527377521613,
+      "weight_in_smallest_quartile": 0.2608172038392227,
+      "net": {
+        "5": {
+          "ann_return": 0.03467863256764106,
+          "sharpe": 0.7397375179816932,
+          "t_stat": 3.2453667503297607,
+          "nw_lag": 3
+        },
+        "10": {
+          "ann_return": 0.026640530032064874,
+          "sharpe": 0.5673431913964249,
+          "t_stat": 2.482753006260373,
+          "nw_lag": 3
+        },
+        "20": {
+          "ann_return": 0.010564324960912495,
+          "sharpe": 0.2241787931540213,
+          "t_stat": 0.9762387378478307,
+          "nw_lag": 3
+        },
+        "30": {
+          "ann_return": -0.005511880110239881,
+          "sharpe": -0.11650349308720198,
+          "t_stat": -0.5049745244812195,
+          "nw_lag": 3
+        },
+        "50": {
+          "ann_return": -0.03766429025254463,
+          "sharpe": -0.7889829890780174,
+          "t_stat": -3.3901872414371272,
+          "nw_lag": 3
+        }
+      },
+      "months_available": 348,
+      "diagnostics": {
+        "months_no_book": 1,
+        "months_liquidated": 0,
+        "notional_liquidated": 0.0,
+        "neutralisation_nonconverged": {
+          "months": 0,
+          "worst_residual_group_mean": 0.0
+        }
+      },
+      "by_period": {
+        "1996-2004": {
+          "label": "1996-2004",
+          "months": 107,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.007898719472885767,
+          "gross_ann_return": 0.0947846336746292,
+          "gross_ann_vol": 0.07138687334858432,
+          "gross_sharpe": 1.3277599820318913,
+          "t_stat": 3.2858556690513816,
+          "mean_traded_notional": 1.2873628780006519,
+          "ann_turnover_x": 15.448354536007823,
+          "breakeven_cost_bps": 61.355812008133476,
+          "mean_cells": 628.4299065420561,
+          "weight_in_smallest_quartile": 0.269694276159432,
+          "net": {
+            "5": {
+              "ann_return": 0.08706045640662531,
+              "sharpe": 1.2183502743172887,
+              "t_stat": 3.0087308500543317,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": 0.07933627913862137,
+              "sharpe": 1.1090945545186521,
+              "t_stat": 2.7332300197043895,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": 0.06388792460261355,
+              "sharpe": 0.8911175093187594,
+              "t_stat": 2.1871486089650336,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": 0.048439570066605736,
+              "sharpe": 0.6739715771149463,
+              "t_stat": 1.6477001129556954,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": 0.01754286099459011,
+              "sharpe": 0.24272508612428248,
+              "t_stat": 0.5889955779592995,
+              "nw_lag": 3
+            }
+          }
+        },
+        "2005-2014": {
+          "label": "2005-2014",
+          "months": 120,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.0029794176218743544,
+          "gross_ann_return": 0.035753011462492254,
+          "gross_ann_vol": 0.029162678664100775,
+          "gross_sharpe": 1.2259851666679773,
+          "t_stat": 3.545801870461591,
+          "mean_traded_notional": 1.3291455970018915,
+          "ann_turnover_x": 15.949747164022698,
+          "breakeven_cost_bps": 22.41603650190713,
+          "mean_cells": 1078.5666666666666,
+          "weight_in_smallest_quartile": 0.2575197559835111,
+          "net": {
+            "5": {
+              "ann_return": 0.0277781378804809,
+              "sharpe": 0.9498203255524447,
+              "t_stat": 2.736756718439145,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": 0.019803264298469552,
+              "sharpe": 0.6750864758914882,
+              "t_stat": 1.9379223264152108,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": 0.0038535171344468546,
+              "sharpe": 0.13049993372111957,
+              "t_stat": 0.3718845428671141,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.012096230029575843,
+              "sharpe": -0.4066554990819723,
+              "t_stat": -1.1506145834240273,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.043995724357621245,
+              "sharpe": -1.4546887704971505,
+              "t_stat": -4.06045196165787,
+              "nw_lag": 3
+            }
+          }
+        },
+        "2015-2024": {
+          "label": "2015-2024",
+          "months": 120,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.00027110409870277234,
+          "gross_ann_return": 0.003253249184433268,
+          "gross_ann_vol": 0.025344331879124757,
+          "gross_sharpe": 0.12836200220029695,
+          "t_stat": 0.4554677650835888,
+          "mean_traded_notional": 1.3968746976766075,
+          "ann_turnover_x": 16.76249637211929,
+          "breakeven_cost_bps": 1.9407903883841129,
+          "mean_cells": 1215.6,
+          "weight_in_smallest_quartile": 0.25619926220941436,
+          "net": {
+            "5": {
+              "ann_return": -0.005127999001626377,
+              "sharpe": -0.20214796853358932,
+              "t_stat": -0.7143060328557315,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": -0.013509247187686032,
+              "sharpe": -0.5318899902445915,
+              "t_stat": -1.8718393472386474,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": -0.030271743559805317,
+              "sharpe": -1.1878769346078228,
+              "t_stat": -4.147675559755011,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.0470342399319246,
+              "sharpe": -1.8372738471703705,
+              "t_stat": -6.3675217862052325,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.08055923267616319,
+              "sharpe": -3.1076582257158654,
+              "t_stat": -10.62509726453279,
+              "nw_lag": 3
+            }
+          }
+        }
+      }
+    },
+    "country": {
+      "label": "country",
+      "months": 347,
+      "nw_lag": 3,
+      "gross_mean_monthly": 0.0018263074344345405,
+      "gross_ann_return": 0.021915689213214486,
+      "gross_ann_vol": 0.020137518770245454,
+      "gross_sharpe": 1.0883013673758257,
+      "t_stat": 5.619768093222677,
+      "mean_traded_notional": 1.355103872652379,
+      "ann_turnover_x": 16.26124647182855,
+      "breakeven_cost_bps": 13.47725049932787,
+      "mean_cells": 987.1527377521613,
+      "weight_in_smallest_quartile": 0.26100859135771115,
+      "net": {
+        "5": {
+          "ann_return": 0.013785065977300212,
+          "sharpe": 0.6841382375867207,
+          "t_stat": 3.5159271944830905,
+          "nw_lag": 3
+        },
+        "10": {
+          "ann_return": 0.005654442741385938,
+          "sharpe": 0.2803652820994246,
+          "t_stat": 1.4341042605138412,
+          "nw_lag": 3
+        },
+        "20": {
+          "ann_return": -0.010606803730442609,
+          "sharpe": -0.5244407995910743,
+          "t_stat": -2.6581971078150426,
+          "nw_lag": 3
+        },
+        "30": {
+          "ann_return": -0.02686805020227116,
+          "sharpe": -1.3230376146568286,
+          "t_stat": -6.647620335789873,
+          "nw_lag": 3
+        },
+        "50": {
+          "ann_return": -0.05939054314592826,
+          "sharpe": -2.890008238855865,
+          "t_stat": -14.288184115648573,
+          "nw_lag": 3
+        }
+      },
+      "months_available": 348,
+      "diagnostics": {
+        "months_no_book": 1,
+        "months_liquidated": 0,
+        "notional_liquidated": 0.0,
+        "neutralisation_nonconverged": {
+          "months": 0,
+          "worst_residual_group_mean": 0.0
+        }
+      },
+      "by_period": {
+        "1996-2004": {
+          "label": "1996-2004",
+          "months": 107,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.0030054885500797593,
+          "gross_ann_return": 0.03606586260095711,
+          "gross_ann_vol": 0.024806064320261594,
+          "gross_sharpe": 1.4539131292785736,
+          "t_stat": 4.42910723649838,
+          "mean_traded_notional": 1.3295246109844578,
+          "ann_turnover_x": 15.954295331813494,
+          "breakeven_cost_bps": 22.605738361280277,
+          "mean_cells": 628.4299065420561,
+          "weight_in_smallest_quartile": 0.2696255046251237,
+          "net": {
+            "5": {
+              "ann_return": 0.028088714935050354,
+              "sharpe": 1.1323440728450918,
+              "t_stat": 3.435370408401744,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": 0.0201115672691436,
+              "sharpe": 0.8105666121570152,
+              "t_stat": 2.4491141533131113,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": 0.004157271937330105,
+              "sharpe": 0.1673478212600486,
+              "t_stat": 0.5015613326081914,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.011797023394483396,
+              "sharpe": -0.4738318331656736,
+              "t_stat": -1.408874843045613,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.0437056140581104,
+              "sharpe": -1.7426427941895875,
+              "t_stat": -5.102655351315301,
+              "nw_lag": 3
+            }
+          }
+        },
+        "2005-2014": {
+          "label": "2005-2014",
+          "months": 120,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.0018599852702816588,
+          "gross_ann_return": 0.022319823243379906,
+          "gross_ann_vol": 0.018092306832515566,
+          "gross_sharpe": 1.233663758303426,
+          "t_stat": 3.602268817615644,
+          "mean_traded_notional": 1.3451531451709267,
+          "ann_turnover_x": 16.14183774205112,
+          "breakeven_cost_bps": 13.827312354425736,
+          "mean_cells": 1078.5666666666666,
+          "weight_in_smallest_quartile": 0.25840819368332935,
+          "net": {
+            "5": {
+              "ann_return": 0.014248904372354345,
+              "sharpe": 0.786661842652563,
+              "t_stat": 2.282576947788441,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": 0.006177985501328779,
+              "sharpe": 0.3405644212505906,
+              "t_stat": 0.9820365887956971,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": -0.009963852240722345,
+              "sharpe": -0.5470320716434759,
+              "t_stat": -1.5582662923787065,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.026105689982773475,
+              "sharpe": -1.425461442102209,
+              "t_stat": -4.013020794138259,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.058389365466875724,
+              "sharpe": -3.1413089959236045,
+              "t_stat": -8.651105771872565,
+              "nw_lag": 3
+            }
+          }
+        },
+        "2015-2024": {
+          "label": "2015-2024",
+          "months": 120,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.0007411931038037692,
+          "gross_ann_return": 0.00889431724564523,
+          "gross_ann_vol": 0.016563771207479552,
+          "gross_sharpe": 0.5369741669474947,
+          "t_stat": 1.7937845392238836,
+          "mean_traded_notional": 1.3878627751210602,
+          "ann_turnover_x": 16.654353301452723,
+          "breakeven_cost_bps": 5.3405359455592905,
+          "mean_cells": 1215.6,
+          "weight_in_smallest_quartile": 0.25592557470198357,
+          "net": {
+            "5": {
+              "ann_return": 0.0005671405949188694,
+              "sharpe": 0.03424608169724711,
+              "t_stat": 0.11426784319072869,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": -0.00776003605580749,
+              "sharpe": -0.46845011430657274,
+              "t_stat": -1.561479634238034,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": -0.024414389357260213,
+              "sharpe": -1.4709791091703728,
+              "t_stat": -4.895448215701814,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.04106874265871293,
+              "sharpe": -2.4651562910506857,
+              "t_stat": -8.19600926754682,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.07437744926161838,
+              "sharpe": -4.407897329579556,
+              "t_stat": -14.651960503787752,
+              "nw_lag": 3
+            }
+          }
+        }
+      }
+    },
+    "country_industry": {
+      "label": "country_industry",
+      "months": 347,
+      "nw_lag": 3,
+      "gross_mean_monthly": 0.00038132983761296566,
+      "gross_ann_return": 0.004575958051355588,
+      "gross_ann_vol": 0.01445161104552626,
+      "gross_sharpe": 0.3166399951493403,
+      "t_stat": 1.676456175558125,
+      "mean_traded_notional": 1.3661433685619953,
+      "ann_turnover_x": 16.393720422743943,
+      "breakeven_cost_bps": 2.7912871107690114,
+      "mean_cells": 987.1527377521613,
+      "weight_in_smallest_quartile": 0.270041674727842,
+      "net": {
+        "5": {
+          "ann_return": -0.0036209021600163817,
+          "sharpe": -0.2504155738121594,
+          "t_stat": -1.3235203876334785,
+          "nw_lag": 3
+        },
+        "10": {
+          "ann_return": -0.011817762371388353,
+          "sharpe": -0.8163664079578722,
+          "t_stat": -4.307210862442887,
+          "nw_lag": 3
+        },
+        "20": {
+          "ann_return": -0.02821148279413229,
+          "sharpe": -1.941010299115633,
+          "t_stat": -10.20538820883833,
+          "nw_lag": 3
+        },
+        "30": {
+          "ann_return": -0.04460520321687624,
+          "sharpe": -3.049647691909547,
+          "t_stat": -15.979709147000102,
+          "nw_lag": 3
+        },
+        "50": {
+          "ann_return": -0.07739264406236411,
+          "sharpe": -5.191326345800296,
+          "t_stat": -27.02626614907516,
+          "nw_lag": 3
+        }
+      },
+      "months_available": 348,
+      "diagnostics": {
+        "months_no_book": 1,
+        "months_liquidated": 0,
+        "notional_liquidated": 0.0,
+        "neutralisation_nonconverged": {
+          "months": 0,
+          "worst_residual_group_mean": 0.0
+        }
+      },
+      "by_period": {
+        "1996-2004": {
+          "label": "1996-2004",
+          "months": 107,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.0005718422741175459,
+          "gross_ann_return": 0.00686210728941055,
+          "gross_ann_vol": 0.0172756647676967,
+          "gross_sharpe": 0.3972123435876007,
+          "t_stat": 1.134450050118978,
+          "mean_traded_notional": 1.343211161023006,
+          "ann_turnover_x": 16.118533932276073,
+          "breakeven_cost_bps": 4.257277565219335,
+          "mean_cells": 628.4299065420561,
+          "weight_in_smallest_quartile": 0.2725383427464476,
+          "net": {
+            "5": {
+              "ann_return": -0.0011971596767274845,
+              "sharpe": -0.0693565074440178,
+              "t_stat": -0.19852184360201652,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": -0.009256426642865523,
+              "sharpe": -0.5364673741876484,
+              "t_stat": -1.5389786775494694,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": -0.025374960575141596,
+              "sharpe": -1.4696652062776427,
+              "t_stat": -4.235091042848289,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.04149349450741766,
+              "sharpe": -2.397108786472944,
+              "t_stat": -6.938949643148723,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.07373056237196984,
+              "sharpe": -4.214517240533569,
+              "t_stat": -12.308616615837153,
+              "nw_lag": 3
+            }
+          }
+        },
+        "2005-2014": {
+          "label": "2005-2014",
+          "months": 120,
+          "nw_lag": 3,
+          "gross_mean_monthly": 0.0005235333108978322,
+          "gross_ann_return": 0.006282399730773986,
+          "gross_ann_vol": 0.013032011627450069,
+          "gross_sharpe": 0.48207444179538705,
+          "t_stat": 1.515427342054532,
+          "mean_traded_notional": 1.3601161852974741,
+          "ann_turnover_x": 16.32139422356969,
+          "breakeven_cost_bps": 3.84918080203074,
+          "mean_cells": 1078.5666666666666,
+          "weight_in_smallest_quartile": 0.2688984042477848,
+          "net": {
+            "5": {
+              "ann_return": -0.0018782973810108584,
+              "sharpe": -0.14374360695196017,
+              "t_stat": -0.44815794734389464,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": -0.010038994492795706,
+              "sharpe": -0.765780070285924,
+              "t_stat": -2.368082980457341,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": -0.026360388716365396,
+              "sharpe": -1.994467444001105,
+              "t_stat": -6.0695138820302175,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.04268178293993509,
+              "sharpe": -3.1964049888169037,
+              "t_stat": -9.577876461500626,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.07532457138707448,
+              "sharpe": -5.4944704966188835,
+              "t_stat": -15.998632090801527,
+              "nw_lag": 3
+            }
+          }
+        },
+        "2015-2024": {
+          "label": "2015-2024",
+          "months": 120,
+          "nw_lag": 3,
+          "gross_mean_monthly": 6.925277511151517e-05,
+          "gross_ann_return": 0.000831033301338182,
+          "gross_ann_vol": 0.013028763196141694,
+          "gross_sharpe": 0.06378451191624099,
+          "t_stat": 0.2128848305552546,
+          "mean_traded_notional": 1.3926184368821144,
+          "ann_turnover_x": 16.711421242585374,
+          "breakeven_cost_bps": 0.4972846350258211,
+          "mean_cells": 1215.6,
+          "weight_in_smallest_quartile": 0.26895874955797594,
+          "net": {
+            "5": {
+              "ann_return": -0.007524677319954506,
+              "sharpe": -0.5774627247233346,
+              "t_stat": -1.9268768022347957,
+              "nw_lag": 3
+            },
+            "10": {
+              "ann_return": -0.015880387941247194,
+              "sharpe": -1.2176016355379584,
+              "t_stat": -4.062609424340755,
+              "nw_lag": 3
+            },
+            "20": {
+              "ann_return": -0.03259180918383257,
+              "sharpe": -2.488763495048762,
+              "t_stat": -8.306720534456804,
+              "nw_lag": 3
+            },
+            "30": {
+              "ann_return": -0.04930323042641793,
+              "sharpe": -3.738497686742263,
+              "t_stat": -12.489822563825948,
+              "nw_lag": 3
+            },
+            "50": {
+              "ann_return": -0.08272607291158868,
+              "sharpe": -6.133898420168234,
+              "t_stat": -20.56598728513293,
+              "nw_lag": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "note": "break-even is a CEILING: no market impact, no borrow, no capacity limit, and a cell's true cost is a cap-weighted blend of its constituents' costs, which this repository has no data for.",
+  "_provenance": {
+    "script": "cost_model.py",
+    "script_sha256": "c103963e865e916b",
+    "written_at": "2026-08-28T22:28:15",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-28T15:28:43",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-28T15:28:44",
+        "sha256": "e02dbc01e33615f0"
+      }
+    }
+  },
+  "variant": null
+}

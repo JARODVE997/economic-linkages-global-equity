@@ -1,0 +1,348 @@
+{
+  "third_party_available": true,
+  "third_party": "statsmodels",
+  "nw_lag": 3,
+  "min_cells": 30,
+  "known_answer": [
+    {
+      "case": "fixed effect recovers a planted slope under country effects 1.6x its size",
+      "planted": [
+        0.31,
+        -0.17
+      ],
+      "recovered": [
+        0.3100000000000001,
+        -0.17000000000000004
+      ],
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "case": "the same data WITHOUT the fixed effect is contaminated, so the control is load-bearing",
+      "planted": [
+        0.31,
+        -0.17
+      ],
+      "recovered": [
+        0.331337983933598,
+        -0.1792565234790481
+      ],
+      "max_abs_error": 0.02133798393359798,
+      "tolerance": "must EXCEED 1e-3",
+      "pass": true
+    },
+    {
+      "case": "the TWO-WAY fixed effect recovers a planted slope under country AND industry effects, both larger than the signal",
+      "planted": [
+        0.23,
+        -0.41
+      ],
+      "recovered": [
+        0.23000000000000007,
+        -0.41000000000000025
+      ],
+      "months": 1,
+      "observations": 240,
+      "max_abs_error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "case": "the same data under the COUNTRY effect alone is contaminated, so the industry margin is load-bearing",
+      "planted": [
+        0.23,
+        -0.41
+      ],
+      "recovered": [
+        0.20854004815082006,
+        -0.4158340901431836
+      ],
+      "max_abs_error": 0.021459951849179953,
+      "tolerance": "must EXCEED 1e-3",
+      "pass": true
+    },
+    {
+      "case": "sup-Wald locates a planted level shift",
+      "planted_index": 190,
+      "located_index": 190,
+      "abs_error_months": 0,
+      "tolerance": 3,
+      "pass": true
+    },
+    {
+      "case": "sup-Wald on series with NO break rejects at about the nominal rate",
+      "replications": 40,
+      "draws_each": 200,
+      "rejections_at_5pct": 4,
+      "rate": 0.1,
+      "median_p": 0.47512437810945274,
+      "tolerance": "at most 8 of 40 (20%); nominal is 5% and the measured size in results/break_test.json is about 6%",
+      "pass": true
+    },
+    {
+      "case": "Newey-West at lag 0 equals the i.i.d. standard error of the mean",
+      "closed_form": 0.0015298058008273664,
+      "estimator": 0.0015298058008273664,
+      "rel_error": 0.0,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "case": "break-even on a hand-computable book",
+      "closed_form_bps": 20.0,
+      "reference_bps": 20.000000000000004,
+      "rel_error": 1.7763568394002506e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "case": "calendar-distance HAC equals the ordinary one when no month is missing",
+      "gapped": 0.11172468126604353,
+      "ordinary_reference": 0.11172468126604351,
+      "rel_error": 1.2421416333932593e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "case": "and, on months no two of which are within the bandwidth, equals the i.i.d. error exactly while the ordinary estimator does not",
+      "gapped": 0.18257418583505536,
+      "iid_reference": 0.18257418583505536,
+      "ordinary_on_the_gapped_series": 0.033333333333333354,
+      "months_kept": 30,
+      "spacing_months": 6,
+      "rel_error_vs_iid": 0.0,
+      "rel_difference_vs_ordinary": 4.477225575051658,
+      "tolerance": "equal to 1e-12, and differs from ordinary by more than 0.1",
+      "pass": true
+    },
+    {
+      "case": "HAC regression matches statsmodels on coefficient and standard error",
+      "coef": 0.33676492993955826,
+      "statsmodels_coef": 0.33676492993955787,
+      "se": 0.0900032732982514,
+      "statsmodels_se": 0.09000327329825134,
+      "max_abs_error": 3.885780586188048e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    }
+  ],
+  "cross_checks": [
+    {
+      "check": "headline Fama-MacBeth with country x month fixed effects, against country-dummy OLS via statsmodels",
+      "route": "statsmodels.OLS on [X | country dummies]",
+      "months": 347,
+      "months_reference": 347,
+      "observations": 330667,
+      "observations_reference": 330667,
+      "coefficients": [
+        {
+          "name": "own_lag",
+          "mean": 0.008925910392214964,
+          "mean_reference": 0.008925910392214973,
+          "t": 1.450478918822471,
+          "t_reference": 1.4504789188224723
+        },
+        {
+          "name": "industry_lag",
+          "mean": 0.042264778399091145,
+          "mean_reference": 0.0422647783990911,
+          "t": 5.461680189589658,
+          "t_reference": 5.461680189589653
+        },
+        {
+          "name": "foi_up",
+          "mean": 0.02852554447438525,
+          "mean_reference": 0.028525544474385236,
+          "t": 1.3692587351046053,
+          "t_reference": 1.3692587351046035
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.06356015256955284,
+          "mean_reference": 0.0635601525695529,
+          "t": 5.261448751071709,
+          "t_reference": 5.261448751071716
+        }
+      ],
+      "max_abs_diff_coefficient": 5.551115123125783e-17,
+      "max_abs_diff_t": 6.217248937900877e-15,
+      "tolerance_coefficient": 1e-09,
+      "tolerance_t": 1e-06,
+      "pass": true
+    },
+    {
+      "check": "the TWO-WAY country x month AND industry x month Fama-MacBeth, against explicit two-way dummy OLS",
+      "route": "statsmodels.OLS on [X | country dummies | industry dummies]",
+      "months": 347,
+      "months_reference": 347,
+      "observations": 332192,
+      "observations_reference": 332192,
+      "coefficients": [
+        {
+          "name": "own_lag",
+          "mean": 0.001210343327560777,
+          "mean_reference": 0.001210343327560773,
+          "t": 0.20761662038469,
+          "t_reference": 0.20761662038468937
+        },
+        {
+          "name": "foi_up",
+          "mean": -0.01592113420243205,
+          "mean_reference": -0.01592113420243202,
+          "t": -0.7907216269109508,
+          "t_reference": -0.7907216269109493
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.02434554278749107,
+          "mean_reference": 0.024345542787491056,
+          "t": 1.7284203314519755,
+          "t_reference": 1.7284203314519746
+        }
+      ],
+      "max_abs_diff_coefficient": 3.122502256758253e-17,
+      "max_abs_diff_t": 1.5543122344752192e-15,
+      "tolerance_coefficient": 1e-08,
+      "tolerance_t": 1e-05,
+      "pass": true
+    },
+    {
+      "check": "sup-Wald on the committed foi_do series, against a prefix-sum implementation",
+      "route": "running sums of x and x^2 instead of per-candidate slicing",
+      "statistic": 9.318192504330947,
+      "statistic_reference": 9.318192504330982,
+      "index": 240,
+      "index_reference": 240,
+      "break_month": "2016-02",
+      "rel_diff": 3.812663965838056e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "check": "Newey-West standard error of the committed foi_do series, at six lags",
+      "route": "statsmodels HAC (third-party) and a np.correlate reference",
+      "third_party": true,
+      "by_lag": {
+        "0": {
+          "estimator": 0.012096940209468455,
+          "reference": 0.012096940209468455,
+          "rel_diff": 0.0,
+          "statsmodels": 0.01209694020946846,
+          "rel_diff_statsmodels": 4.3020551790915174e-16
+        },
+        "1": {
+          "estimator": 0.011965840251447504,
+          "reference": 0.011965840251447504,
+          "rel_diff": 0.0,
+          "statsmodels": 0.011965840251447509,
+          "rel_diff_statsmodels": 4.349189290990971e-16
+        },
+        "3": {
+          "estimator": 0.012080351929039737,
+          "reference": 0.012080351929039737,
+          "rel_diff": 0.0,
+          "statsmodels": 0.012080351929039742,
+          "rel_diff_statsmodels": 4.30796259786125e-16
+        },
+        "5": {
+          "estimator": 0.012508210359242121,
+          "reference": 0.012508210359242121,
+          "rel_diff": 0.0,
+          "statsmodels": 0.012508210359242124,
+          "rel_diff_statsmodels": 2.7737356922448086e-16
+        },
+        "6": {
+          "estimator": 0.012641200090606625,
+          "reference": 0.012641200090606625,
+          "rel_diff": 0.0,
+          "statsmodels": 0.01264120009060663,
+          "rel_diff_statsmodels": 4.1168325717726075e-16
+        },
+        "8": {
+          "estimator": 0.012857890800052974,
+          "reference": 0.012857890800052974,
+          "rel_diff": 0.0,
+          "statsmodels": 0.012857890800052979,
+          "rel_diff_statsmodels": 4.047452656783318e-16
+        }
+      },
+      "max_rel_diff": 4.349189290990971e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "check": "the break test's monthly foi_do series, against the pooled estimator's own per-month betas",
+      "route": "fama_macbeth(..., return_betas=True) on the whole panel versus one single-month call per month",
+      "months": 347,
+      "months_pooled": 347,
+      "month_labels_identical": true,
+      "max_abs_diff": 0.0,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "break_test.sup_wald_prefix, against the per-candidate sup_wald the study publishes with",
+      "route": "the module's own vectorised path, used only by the size and power check",
+      "statistic": 9.318192504330982,
+      "statistic_reference": 9.318192504330947,
+      "index": 240,
+      "index_reference": 240,
+      "rel_diff": 3.812663965838071e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "check": "multiple_testing.nw_se_columns, against the published newey_west, column by column",
+      "route": "one vectorised pass over the beta matrix versus k separate calls",
+      "columns": 4,
+      "max_rel_diff": 4.996122562228757e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "Holm and Benjamini-Hochberg, against statsmodels",
+      "route": "statsmodels.stats.multitest.multipletests",
+      "third_party": true,
+      "m": 512,
+      "source": "results/multiple_testing.json, widest family",
+      "max_abs_diff_holm": 0.0,
+      "max_abs_diff_bh": 0.0,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "country-neutral break-even, recomputed from the emitted monthly rows",
+      "route": "mean(gross)/mean(traded) directly, no accumulators",
+      "breakeven_bps": 13.47725049932787,
+      "reference_bps": 13.47725049932787,
+      "rel_diff": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    }
+  ],
+  "n_pass": 20,
+  "n_fail": 0,
+  "n_skipped": 0,
+  "n_known_answer": 11,
+  "n_cross_checks": 9,
+  "note": "Agreement between two implementations rules out a coding error in one of them. It does not rule out a shared misunderstanding of what the estimator should be - only the known-answer cases test that, and only for the properties they plant. What this file does NOT verify is listed in README.md under what a referee would object to.",
+  "_provenance": {
+    "script": "verify_estimators.py",
+    "script_sha256": "75be9321e75a8aef",
+    "written_at": "2026-08-31T16:48:37",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-31T14:31:09",
+        "sha256": "e02dbc01e33615f0"
+      }
+    }
+  }
+}

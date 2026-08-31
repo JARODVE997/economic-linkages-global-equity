@@ -1,0 +1,3 @@
+file,bytes,sha256,url,fetched_at,acquired
+ICIO2021_2010-2014.zip,122833597,190c2fad01f6c3cc7875dc56dd4d233c1ea11a1b70e07cbbae4a42464a00f8e8,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2021/ICIO2021_2010-2014.zip,2026-08-24T20:57:38,manual browser download
+ICIO2021_ReadMe_csv.xlsx,290771,7b314dc82698b05fc977fe4317556cebd2a483a8bb9a3fade4d13238d86f2730,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2021/ICIO2021_ReadMe_csv.xlsx,2026-08-20T16:34:58,automated fetch

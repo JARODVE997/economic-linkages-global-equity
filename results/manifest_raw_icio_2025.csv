@@ -1,0 +1,9 @@
+file,bytes,sha256,url,fetched_at,acquired
+1995-2000_SML.zip,110135258,3bfd5cb014bf3436e3435ad50c0e6b66039ad2f6c484e6e26fad0bc92ef4725b,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/1995-2000_SML.zip,2026-08-22T04:49:14,manual browser download
+2001-2005_SML.zip,99391392,75015a66e7944e7377a5a08a02155a472517efe4e4a36b1116c7542f759f78f6,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/2001-2005_SML.zip,2026-08-22T04:49:15,manual browser download
+2006-2010_SML.zip,111587430,e57685c00ad30b4353e1e7de24910ba70b181c5198c9dbb6d46eb349de76f35a,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/2006-2010_SML.zip,2026-08-22T04:49:17,manual browser download
+2011-2015_SML.zip,116134326,d9025195bdb9a03278ba6403066cef2969cc30185a1b28117c9452994a203619,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/2011-2015_SML.zip,2026-08-22T04:49:18,manual browser download
+2016-2022_SML.zip,166241019,46db55c45747e26dde5c1716d072b2aa74ace362a4424491ac646d2ab175befb,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/2016-2022_SML.zip,2026-08-22T04:49:20,manual browser download
+ICIO2025annex.pdf,316327,16809b1684d44cf7f1ac4e410a8bd08d8638dce80678ef1bb0b26e17242c9cb5,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/ICIO2025annex.pdf,2026-08-22T03:03:35,automated fetch
+ReadMe_ICIO_extended.xlsx,345079,5ef98ae2cdc66d943cc120977897afea99ade1ed38eca5577f2923882a65fe37,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/ReadMe_ICIO_extended.xlsx,2026-08-22T03:03:35,automated fetch
+ReadMe_ICIO_small.xlsx,328422,dec015b4d89190607fac90710352c9076d0c58ddfcdf6abf1fb6703d6cfca1ba,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/ReadMe_ICIO_small.xlsx,2026-08-22T03:03:34,automated fetch

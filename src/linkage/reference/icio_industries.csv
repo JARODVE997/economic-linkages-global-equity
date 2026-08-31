@@ -1,0 +1,51 @@
+idx,icio_industry,isic_rev4,name
+1,A01,01,Agriculture and hunting
+2,A02,02,Forestry and logging
+3,A03,03,Fishing and aquaculture
+4,B05,05,Mining of coal and lignite
+5,B06,06,Extraction of crude petroleum and natural gas
+6,B07,07,Mining of metal ores
+7,B08,08,Other mining and quarrying
+8,B09,09,Mining support service activities
+9,C10T12,"10, 11, 12",Manufacture of food products; beverages and tobacco products
+10,C13T15,"13, 14, 15",Manufacture of textiles, wearing apparel, leather and related products
+11,C16,16,Manufacture of wood and of products of wood and cork
+12,C17_18,"17, 18",Manufacture of paper and paper products; Printing and reproduction of recorded media
+13,C19,19,Manufacture of coke and refined petroleum products
+14,C20,20,Manufacture of chemicals and chemical products
+15,C21,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations
+16,C22,22,Manufacture of rubber and plastic products
+17,C23,23,Manufacture of other non-metallic mineral products
+18,C24A,"241, 2431",Manufacture of basic iron and steel
+19,C24B,"242, 2432",Manufacture of basic precious and other non-ferrous metals
+20,C25,25,Manufacture of fabricated metal products
+21,C26,26,Manufacture of computer, electronic and optical products
+22,C27,27,Manufacture of electrical equipment
+23,C28,28,Manufacture of machinery and equipment n.e.c.
+24,C29,29,"Manufacture of motor vehicles, trailers and semi-trailers"
+25,C301,301,Building of ships and boats
+26,C302T309,302 to 309,Manufacture of other transport equipment
+27,C31T33,"31, 32, 33",Manufacture of furniture; other manufacturing; repair and installation of machinery and equipment
+28,D,35,"Electricity, gas, steam and air conditioning supply"
+29,E,"36, 37, 38, 39",Water supply; sewerage, waste management and remediation activities
+30,F,"41, 42, 43",Construction
+31,G,"45, 46, 47",Wholesale and retail trade; repair of motor vehicles and motorcycles
+32,H49,49,Land transport and transport via pipelines
+33,H50,50,Water transport
+34,H51,51,Air transport
+35,H52,52,Warehousing and support activities for transportation
+36,H53,53,Postal and courier activities
+37,I,"55, 56",Accommodation and food service activities
+38,J58T60,"58, 59, 60",Publishing, Motion picture, video, television programme production and broadcasting activities
+39,J61,61,Telecommunications
+40,J62_63,"62, 63",Computer programming and information service activities
+41,K,"64, 65, 66",Financial and insurance activities
+42,L,68,Real estate activities
+43,M,69 to 75,Professional, scientific and technical activities
+44,N,77 to 82,Administrative and support service activities
+45,O,84,Public administration and defence; compulsory social security
+46,P,85,Education
+47,Q,"86, 87, 88",Human health and social work activities
+48,R,"90, 91, 92, 93",Arts, entertainment and recreation activities
+49,S,"94, 95, 96",Other service activities
+50,T,"97, 98",Activities of households as employers

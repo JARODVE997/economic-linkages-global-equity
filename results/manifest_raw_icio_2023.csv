@@ -1,0 +1,4 @@
+file,bytes,sha256,url,fetched_at,acquired
+2011-2015_SML.zip,95860435,dbfc9c310608a2c8bac629dd1bd0d7a8d85e376673185605f7ba97699468f16f,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2023/2011-2015_SML.zip,2026-08-24T20:57:35,manual browser download
+ReadMe_ICIO_extended.xlsx,317132,8626bf564d9dfc50a3ca46cb69fe7e63e1ec3f68856f4ede48c48c33df70f616,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2023/ReadMe_ICIO_extended.xlsx,2026-08-20T16:34:56,automated fetch
+ReadMe_ICIO_small.xlsx,281536,04a5632604d4f4349d4d15547034cef9c1bfcddc4ff58af84ebb176044b50d7c,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2023/ReadMe_ICIO_small.xlsx,2026-08-20T16:34:56,automated fetch

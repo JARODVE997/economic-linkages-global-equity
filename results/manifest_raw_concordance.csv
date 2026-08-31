@@ -1,0 +1,7 @@
+file,bytes,sha256,url,fetched_at,acquired
+1987_SIC_to_2002_NAICS.xls,406016,fcb8ad7e4162a4d95c39ebe51c12e8ec20dfa6a31f2e81bf8fb1de08fbedc937,https://www.census.gov/naics/concordances/1987_SIC_to_2002_NAICS.xls,2026-08-23T19:14:21,automated fetch
+2002_to_2007_NAICS.xls,161280,a4b00b2195e318420962ba52b77f3c3122e83d893a9f804e820c151847ec85b1,https://www.census.gov/naics/concordances/2002_to_2007_NAICS.xls,2026-08-23T19:14:22,automated fetch
+2007_to_2012_NAICS.xls,171520,302b8abcd78881f1ea5aa4c6c9104811bf8fa10d57b48d492939de5cacc8cfc5,https://www.census.gov/naics/concordances/2007_to_2012_NAICS.xls,2026-08-23T19:14:22,automated fetch
+2012_to_2017_NAICS.xlsx,58543,17f463f7e8385df1cc762fadf0dd5c25910aa27034ca96275a906608399188f5,https://www.census.gov/naics/concordances/2012_to_2017_NAICS.xlsx,2026-08-23T19:14:23,automated fetch
+2017_NAICS_to_ISIC_4.xlsx,128316,c8d4ba0537fbba4a30f93a056ee32a1571234d1312e6b2eae6bd58a2d973138b,https://www.census.gov/naics/concordances/2017_NAICS_to_ISIC_4.xlsx,2026-08-22T23:04:13,automated fetch
+ISIC_4_to_2017_NAICS.xlsx,127288,9736917600feffeb527d66d29b5ba434860ed2ea971c45aa6d7c01944cdfe111,https://www.census.gov/naics/concordances/ISIC_4_to_2017_NAICS.xlsx,2026-08-22T23:04:10,automated fetch

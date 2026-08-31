@@ -1,0 +1,160 @@
+{
+  "core_months": 36,
+  "draws": 200,
+  "seed": 20260824,
+  "core_cells": 691,
+  "early_cells_any": 933,
+  "periods": {
+    "1996-2004": {
+      "n_all": 64577,
+      "n_core": 59489,
+      "all_cells": {
+        "foi_up": {
+          "mean": 0.06961815421282616,
+          "t": 1.6989491829026195
+        },
+        "foi_do": {
+          "mean": 0.10908253408118816,
+          "t": 4.981676474141635
+        }
+      },
+      "core_cells": {
+        "foi_up": {
+          "mean": 0.07610268071473128,
+          "t": 1.7454424209190282
+        },
+        "foi_do": {
+          "mean": 0.1172329509947227,
+          "t": 4.648471127687254
+        }
+      },
+      "distinct_cells_all": 933,
+      "distinct_cells_core": 691
+    },
+    "2005-2014": {
+      "n_all": 125016,
+      "n_core": 73423,
+      "all_cells": {
+        "foi_up": {
+          "mean": 0.00727576074126513,
+          "t": 0.24907241360372526
+        },
+        "foi_do": {
+          "mean": 0.06632805588768,
+          "t": 3.086688912665257
+        }
+      },
+      "core_cells": {
+        "foi_up": {
+          "mean": -0.03437335779094542,
+          "t": -0.872461960033022
+        },
+        "foi_do": {
+          "mean": 0.10410011669599331,
+          "t": 3.9345834949719305
+        }
+      },
+      "distinct_cells_all": 1347,
+      "distinct_cells_core": 667
+    },
+    "2015-2024": {
+      "n_all": 142599,
+      "n_core": 71343,
+      "all_cells": {
+        "foi_up": {
+          "mean": 0.013134417857395555,
+          "t": 0.35457993234617025
+        },
+        "foi_do": {
+          "mean": 0.02020145907021755,
+          "t": 1.262381321865902
+        }
+      },
+      "core_cells": {
+        "foi_up": {
+          "mean": 0.003659250201687551,
+          "t": 0.106425943503418
+        },
+        "foi_do": {
+          "mean": 0.033095753290437825,
+          "t": 1.3307302851719047
+        }
+      },
+      "distinct_cells_all": 1380,
+      "distinct_cells_core": 624
+    }
+  },
+  "random_control": {
+    "1996-2004": {
+      "n_draws": 200,
+      "matched_on": "cell-months",
+      "core_cell_months": 59489,
+      "core_cells": 691,
+      "drawn_from": "all cells in the period",
+      "cells_in_period": 933,
+      "mean_overlap_with_core": 0.9212117639698195,
+      "note": "a disjoint control is infeasible: the core cells hold most of every period's cell-months, so the complement cannot reach a matched size. The overlap makes this comparison conservative.",
+      "foi_do_mean": 0.10839323303586579,
+      "foi_do_p5": 0.09678506189500849,
+      "foi_do_p95": 0.11944989928176476,
+      "t_mean": 4.752887963781581,
+      "t_p5": 4.151845373967623,
+      "t_p95": 5.393394419237367,
+      "core_percentile": 0.88
+    },
+    "2005-2014": {
+      "n_draws": 200,
+      "matched_on": "cell-months",
+      "core_cell_months": 73423,
+      "core_cells": 667,
+      "drawn_from": "all cells in the period",
+      "cells_in_period": 1347,
+      "mean_overlap_with_core": 0.587044955662597,
+      "note": "a disjoint control is infeasible: the core cells hold most of every period's cell-months, so the complement cannot reach a matched size. The overlap makes this comparison conservative.",
+      "foi_do_mean": 0.06629493553648555,
+      "foi_do_p5": 0.04347375070422426,
+      "foi_do_p95": 0.09380067972942123,
+      "t_mean": 2.5814837656653165,
+      "t_p5": 1.7240632324263907,
+      "t_p95": 3.5519958855234663,
+      "core_percentile": 0.99
+    },
+    "2015-2024": {
+      "n_draws": 200,
+      "matched_on": "cell-months",
+      "core_cell_months": 71343,
+      "core_cells": 624,
+      "drawn_from": "all cells in the period",
+      "cells_in_period": 1380,
+      "mean_overlap_with_core": 0.5013523813308133,
+      "note": "a disjoint control is infeasible: the core cells hold most of every period's cell-months, so the complement cannot reach a matched size. The overlap makes this comparison conservative.",
+      "foi_do_mean": 0.021629851610627915,
+      "foi_do_p5": -0.0031522928907362054,
+      "foi_do_p95": 0.04693349995796086,
+      "t_mean": 0.9419428240169074,
+      "t_p5": -0.13255391724499743,
+      "t_p95": 2.0274862914735925,
+      "core_percentile": 0.77
+    }
+  },
+  "note": "tests ONLY the dilution explanation from OBS-010 - that the late cross-section is diluted by cells the early one did not have. It says nothing about the other two candidates (early-sample artefact, arbitrage), which remain untested.",
+  "_provenance": {
+    "script": "dilution_test.py",
+    "script_sha256": "07a6beee4242029b",
+    "written_at": "2026-08-28T22:27:48",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-28T15:28:43",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-28T15:28:44",
+        "sha256": "e02dbc01e33615f0"
+      }
+    }
+  },
+  "variant": null
+}

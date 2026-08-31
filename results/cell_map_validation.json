@@ -1,0 +1,153 @@
+{
+  "all_ncty1": {
+    "reported": {
+      "haven_override_headquarters": {
+        "n": 542,
+        "median_share": 0.9760576746763899,
+        "assigned_is_largest": 0.6715867158671587
+      },
+      "incorporation": {
+        "n": 13427,
+        "median_share": 1.0,
+        "assigned_is_largest": 0.8699635063677664
+      },
+      "incorporation_hq_elsewhere": {
+        "n": 53,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.03773584905660377
+      }
+    },
+    "omitted_too_small": {}
+  },
+  "all_ncty2": {
+    "reported": {
+      "haven_override_headquarters": {
+        "n": 220,
+        "median_share": 0.3564585921878022,
+        "assigned_is_largest": 0.4772727272727273
+      },
+      "incorporation": {
+        "n": 4222,
+        "median_share": 0.7782461893877989,
+        "assigned_is_largest": 0.7375651350071056
+      },
+      "incorporation_hq_elsewhere": {
+        "n": 41,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.04878048780487805
+      }
+    },
+    "omitted_too_small": {}
+  },
+  "all_ncty3": {
+    "reported": {
+      "haven_override_headquarters": {
+        "n": 138,
+        "median_share": 0.2468173515312168,
+        "assigned_is_largest": 0.43478260869565216
+      },
+      "incorporation": {
+        "n": 2227,
+        "median_share": 0.655595909395011,
+        "assigned_is_largest": 0.6973506960035922
+      },
+      "incorporation_hq_elsewhere": {
+        "n": 31,
+        "median_share": 0.008390487316071414,
+        "assigned_is_largest": 0.03225806451612903
+      }
+    },
+    "omitted_too_small": {}
+  },
+  "nondom_ncty1": {
+    "reported": {
+      "haven_override_headquarters": {
+        "n": 535,
+        "median_share": 0.9731779543557783,
+        "assigned_is_largest": 0.6392523364485981
+      },
+      "incorporation": {
+        "n": 4960,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.04213709677419355
+      },
+      "incorporation_hq_elsewhere": {
+        "n": 49,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.0
+      }
+    },
+    "omitted_too_small": {}
+  },
+  "nondom_ncty2": {
+    "reported": {
+      "haven_override_headquarters": {
+        "n": 209,
+        "median_share": 0.2406644414311046,
+        "assigned_is_largest": 0.41148325358851673
+      },
+      "incorporation": {
+        "n": 2394,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.024644945697577275
+      },
+      "incorporation_hq_elsewhere": {
+        "n": 37,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.0
+      }
+    },
+    "omitted_too_small": {}
+  },
+  "nondom_ncty3": {
+    "reported": {
+      "haven_override_headquarters": {
+        "n": 128,
+        "median_share": 0.2014513244577718,
+        "assigned_is_largest": 0.3828125
+      },
+      "incorporation": {
+        "n": 1410,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.014893617021276596
+      },
+      "incorporation_hq_elsewhere": {
+        "n": 27,
+        "median_share": 0.0,
+        "assigned_is_largest": 0.0
+      }
+    },
+    "omitted_too_small": {}
+  },
+  "test_b": {
+    "all": {
+      "n": 471,
+      "hq_median": 1.0,
+      "hq_largest": 0.692144373673036,
+      "exch_median": 0.0,
+      "exch_largest": 0.08280254777070063,
+      "neither_largest": 0.22505307855626333
+    },
+    ">=2 countries  <-- HEADLINE": {
+      "n": 172,
+      "hq_median": 0.330596488504693,
+      "hq_largest": 0.46511627906976744,
+      "exch_median": 0.0,
+      "exch_largest": 0.16279069767441862,
+      "neither_largest": 0.372093023255814
+    },
+    ">=3 countries": {
+      "n": 109,
+      "hq_median": 0.20272699203198943,
+      "hq_largest": 0.41284403669724773,
+      "exch_median": 0.0,
+      "exch_largest": 0.1651376146788991,
+      "neither_largest": 0.42201834862385323
+    },
+    "single_listed": {
+      "n": 343,
+      "hq_median": 1.0,
+      "exch_median": 0.0
+    }
+  }
+}

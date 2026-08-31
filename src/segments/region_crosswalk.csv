@@ -1,0 +1,202 @@
+label,kind,iso3,basis
+America,country,USA,judgement
+Angola,country,AGO,icio_name
+Argentina,country,ARG,icio_name
+Australia,country,AUS,icio_name
+Austria,country,AUT,icio_name
+Bangladesh,country,BGD,icio_name
+Belarus,country,BLR,icio_name
+Belgium,country,BEL,icio_name
+Brazil,country,BRA,icio_name
+Brunei Darussalam,country,BRN,icio_name
+Bulgaria,country,BGR,icio_name
+Cambodia,country,KHM,icio_name
+Cameroon,country,CMR,icio_name
+Canada,country,CAN,icio_name
+Chile,country,CHL,icio_name
+China,country,CHN,icio_name
+Chinese Taipei,country,TWN,icio_name
+Colombia,country,COL,icio_name
+Costa Rica,country,CRI,icio_name
+Cote d Ivoire,country,CIV,icio_name
+Croatia,country,HRV,icio_name
+Cyprus,country,CYP,icio_name
+Czech Republic,country,CZE,variant
+Czechia,country,CZE,icio_name
+Democratic Republic of the Congo,country,COD,icio_name
+Denmark,country,DNK,icio_name
+Dominican Republic,country,DOM,exact
+Ecuador,country,ECU,exact
+Egypt,country,EGY,icio_name
+England,country,GBR,variant
+Estonia,country,EST,icio_name
+Finland,country,FIN,icio_name
+France,country,FRA,icio_name
+Germany,country,DEU,icio_name
+Great Britain,country,GBR,variant
+Greece,country,GRC,icio_name
+Hong Kong,country,HKG,variant
+Hong Kong China,country,HKG,icio_name
+Hong Kong SAR,country,HKG,variant
+Hungary,country,HUN,icio_name
+Iceland,country,ISL,icio_name
+India,country,IND,icio_name
+Indonesia,country,IDN,icio_name
+Ireland,country,IRL,icio_name
+Israel,country,ISR,icio_name
+Italy,country,ITA,icio_name
+Ivory Coast,country,CIV,variant
+Japan,country,JPN,icio_name
+Jordan,country,JOR,icio_name
+Kazakhstan,country,KAZ,icio_name
+Korea,country,KOR,icio_name
+Lao PDR,country,LAO,icio_name
+Laos,country,LAO,variant
+Latvia,country,LVA,icio_name
+Lithuania,country,LTU,icio_name
+Luxembourg,country,LUX,icio_name
+Mainland China,country,CHN,variant
+Malaysia,country,MYS,icio_name
+Malta,country,MLT,icio_name
+Mexico,country,MEX,icio_name
+Morocco,country,MAR,icio_name
+Myanmar,country,MMR,icio_name
+Netherlands,country,NLD,icio_name
+New Zealand,country,NZL,icio_name
+Nigeria,country,NGA,icio_name
+Norway,country,NOR,icio_name
+PRC,country,CHN,variant
+Pakistan,country,PAK,icio_name
+People's Republic of China,country,CHN,variant
+Peoples Republic of China,country,CHN,variant
+Peru,country,PER,icio_name
+Philippines,country,PHL,icio_name
+Poland,country,POL,icio_name
+Portugal,country,PRT,icio_name
+Puerto Rico,country,USA,judgement
+Republic of Korea,country,KOR,variant
+Romania,country,ROU,icio_name
+Russia,country,RUS,variant
+Russian Federation,country,RUS,icio_name
+Sao Tome and Principe,country,STP,icio_name
+Saudi Arabia,country,SAU,icio_name
+Senegal,country,SEN,icio_name
+Singapore,country,SGP,icio_name
+Slovak Republic,country,SVK,icio_name
+Slovakia,country,SVK,variant
+Slovenia,country,SVN,icio_name
+South Africa,country,ZAF,icio_name
+South Korea,country,KOR,variant
+Spain,country,ESP,icio_name
+Sweden,country,SWE,icio_name
+Switzerland,country,CHE,icio_name
+Taiwan,country,TWN,variant
+Thailand,country,THA,icio_name
+The Netherlands,country,NLD,variant
+Tunisia,country,TUN,icio_name
+Turkey,country,TUR,variant
+Turkiye,country,TUR,icio_name
+U.S.,country,USA,variant
+U.S.A.,country,USA,variant
+UAE,country,ARE,variant
+UK,country,GBR,variant
+US,country,USA,variant
+USA,country,USA,variant
+Ukraine,country,UKR,icio_name
+United Arab Emirates,country,ARE,icio_name
+United Kingdom,country,GBR,icio_name
+United States,country,USA,icio_name
+United States of America,country,USA,variant
+Uruguay,country,URY,exact
+Venezuela,country,VEN,exact
+Viet Nam,country,VNM,icio_name
+Vietnam,country,VNM,variant
+Domestic,domestic,,exact
+No Foreign Areas Reported,domestic,,exact
+"North America,Domestic",domestic,,judgement
+Bermuda,haven,BMU,exact
+British Virgin Islands,haven,VGB,exact
+Cayman Islands,haven,CYM,exact
+Panama,haven,PAN,exact
+All Other,nongeo,,exact
+All Other Countries,nongeo,,exact
+Consolidated,nongeo,,exact
+Corporate,nongeo,,exact
+Corporate & Eliminations,nongeo,,exact
+Corporate and Other,nongeo,,exact
+Eliminations,nongeo,,exact
+Foreign,nongeo,,exact
+Foreign Countries,nongeo,,exact
+Global,nongeo,,exact
+International,nongeo,,exact
+Intersegment,nongeo,,exact
+Non-U.S.,nongeo,,exact
+Non-United States,nongeo,,exact
+Other,nongeo,,exact
+Other Areas,nongeo,,exact
+Other Countries,nongeo,,exact
+Other Foreign,nongeo,,exact
+Other Foreign Countries,nongeo,,exact
+Other International,nongeo,,exact
+Other Regions,nongeo,,exact
+Others,nongeo,,exact
+Outside United States,nongeo,,exact
+Outside the United States,nongeo,,exact
+Rest of World,nongeo,,exact
+Rest of the World,nongeo,,exact
+Segment Total,nongeo,,exact
+Total,nongeo,,exact
+Unallocated,nongeo,,exact
+Worldwide,nongeo,,exact
+APAC,region,,exact
+Africa,region,,exact
+Americas,region,,exact
+Asia,region,,exact
+Asia Pacific,region,,exact
+"Asia,Pacific",region,,exact
+Asia-Pacific,region,,exact
+Asia/Pacific,region,,exact
+Australasia,region,,exact
+Benelux,region,,exact
+Caribbean,region,,exact
+Central America,region,,exact
+Continental Europe,region,,exact
+EMEA,region,,exact
+Eastern Europe,region,,exact
+Emerging Markets,region,,exact
+Europe,region,,exact
+Europe and Middle East,region,,exact
+Europe and Other,region,,exact
+"Europe, Middle East & Africa",region,,exact
+"Europe, Middle East and Africa",region,,exact
+"Europe, Middle East, Africa",region,,exact
+European Union,region,,exact
+Far East,region,,exact
+Greater China,region,,exact
+Iberia,region,,exact
+Latin America,region,,exact
+Middle East,region,,exact
+Middle East and Africa,region,,exact
+Nordic,region,,exact
+North America,region,,exact
+North Sea,region,,exact
+Oceania,region,,exact
+Other Americas,region,,exact
+Other Asia,region,,exact
+Other Asia Pacific,region,,exact
+Other Asia-Pacific,region,,exact
+Other EMEA,region,,exact
+Other Europe,region,,exact
+Other European Countries,region,,exact
+Other North America,region,,exact
+Pacific,region,,exact
+Pacific Rim,region,,exact
+Rest of Asia,region,,exact
+Rest of Europe,region,,exact
+Scandinavia,region,,exact
+South America,region,,exact
+Southeast Asia,region,,exact
+The Americas,region,,exact
+United States & Canada,region,,exact
+United States and Canada,region,,exact
+Western Europe,region,,exact

@@ -1,0 +1,177 @@
+{
+ "_comment": [
+  "OECD ICIO download URLs, harvested from the landing page's client-side",
+  "Download accordion on 2026-08-20. The links are injected by JavaScript, so",
+  "they cannot be scraped with a plain HTTP fetch; they were read out of a",
+  "rendered browser DOM. Re-harvest if OECD republishes.",
+  "",
+  "FOUR EDITIONS ARE STILL HOSTED. This matters more than it looks: the",
+  "point-in-time layer of this study needs to know what trade weights a",
+  "researcher could have held on a given date, and OECD keeping the old",
+  "editions online means those vintages are REAL rather than reconstructed.",
+  "",
+  "release_date below is the month the edition was published and is the date",
+  "the vintage store uses for as_of() resolution. VERIFY each one against the",
+  "OECD announcement before the results are quoted - only 2025 is confirmed",
+  "(Nov 2025, per the OECD blog post announcing the 2025 edition).",
+  "",
+  "expected_bytes: Content-Length read from the origin by HEAD, 2026-08-22. The manual download path has no server response to check against, so the ingest script verifies size before it verifies the zip - a truncated download is the failure mode that actually happens (DEF-005) and a size check names it precisely, where a zip error does not.",
+  "release_date VERIFIED 2026-08-24 against the OECD publication pages for each edition's methodology paper; every edition now carries a release_date_source. The 2023 date was corrected from 2023-11-01 to 2023-11-14. Where the data release and the paper differ, the LATER date is stored, because a later date makes the vintage store fall back to an OLDER edition and that is the direction that cannot manufacture look-ahead."
+ ],
+ "base": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/",
+ "citation": "OECD (2025), OECD Inter-Country Input-Output Database, http://oe.cd/icio",
+ "editions": {
+  "2025": {
+   "release_date": "2025-11-01",
+   "release_date_confirmed": true,
+   "reference_years": [
+    1995,
+    2022
+   ],
+   "economies": 80,
+   "industries": 50,
+   "isic": "Rev.4",
+   "notes": "New in this edition: AGO, ARE, COD, STP. Industry detail up from 45 to 50: agriculture and mining split to 2-digit ISIC divisions, basic iron and steel split from non-ferrous metals, ship and boat building split from other transport equipment.",
+   "readme_small": "ReadMe_ICIO_small.xlsx",
+   "readme_extended": "ReadMe_ICIO_extended.xlsx",
+   "annex": "ICIO2025annex.pdf",
+   "small": [
+    "1995-2000_SML.zip",
+    "2001-2005_SML.zip",
+    "2006-2010_SML.zip",
+    "2011-2015_SML.zip",
+    "2016-2022_SML.zip"
+   ],
+   "extended": [
+    "1995-2000_EXT.zip",
+    "2001-2005_EXT.zip",
+    "2006-2010_EXT.zip",
+    "2011-2015_EXT.zip",
+    "2016-2022_EXT.zip"
+   ],
+   "robjects": [
+    "ICIO2025econA.zip",
+    "ICIO2025econB.zip",
+    "ICIO2025econVB.zip",
+    "ICIO2025econZ.zip",
+    "ICIO2025econOTHER.zip"
+   ],
+   "expected_bytes": {
+    "1995-2000_SML.zip": 110135258,
+    "2001-2005_SML.zip": 99391392,
+    "2006-2010_SML.zip": 111587430,
+    "2011-2015_SML.zip": 116134326,
+    "2016-2022_SML.zip": 166241019
+   },
+   "entries_extended": 85,
+   "entries_small": 81,
+   "small_note": "VERIFIED by parsing 1995_SML.csv and 2022_SML.csv: the SML files carry 81 entries - 80 economies plus ROW - with the China and Mexico sub-splits COLLAPSED. CN1/CN2/MX1/MX2 do not appear. The annex's 85 refers to the extended version. Intermediate block is 4050 x 4050 (81 x 50), plus 486 final demand columns (81 x 6) and OUT; rows end TLS, VA, OUT.",
+   "release_date_source": "Confirmed against the OECD announcement of the 2025 edition."
+  },
+  "2023": {
+   "release_date": "2023-11-14",
+   "release_date_confirmed": true,
+   "reference_years": [
+    1995,
+    2020
+   ],
+   "entries": 77,
+   "economies": 76,
+   "industries": 45,
+   "isic": "Rev.4",
+   "readme_small": "ReadMe_ICIO_small.xlsx",
+   "readme_extended": "ReadMe_ICIO_extended.xlsx",
+   "small": [
+    "1995-2000_SML.zip",
+    "2001-2005_SML.zip",
+    "2006-2010_SML.zip",
+    "2011-2015_SML.zip",
+    "2016-2020_SML.zip"
+   ],
+   "extended": [
+    "1995-2000_EXT.zip",
+    "2001-2005_EXT.zip",
+    "2006-2010_EXT.zip",
+    "2011-2015_EXT.zip",
+    "2016-2020_EXT.zip"
+   ],
+   "robjects": [
+    "ICIO2023econA.zip",
+    "ICIO2023econB.zip",
+    "ICIO2023econVB.zip",
+    "ICIO2023econZ.zip",
+    "ICIO2023econOTHER.zip"
+   ],
+   "expected_bytes": {
+    "1995-2000_SML.zip": 91204797,
+    "2001-2005_SML.zip": 83228365,
+    "2006-2010_SML.zip": 80590102,
+    "2011-2015_SML.zip": 95860435,
+    "2016-2020_SML.zip": 85359213
+   },
+   "release_date_source": "CORRECTED from 2023-11-01. The OECD publication page for 'Development of the OECD Inter Country Input-Output Database 2023' (STI Working Paper 2023/08) gives a publication date of 14 November 2023. The stored date was two weeks EARLY, which is the non-conservative direction: it would have credited a researcher with the 2023 edition for formation dates in the first half of November 2023. See OBS-017."
+  },
+  "2021": {
+   "release_date": "2021-11-01",
+   "release_date_confirmed": true,
+   "reference_years": [
+    1995,
+    2018
+   ],
+   "industries": 45,
+   "isic": "Rev.4",
+   "readme_small": "ICIO2021_ReadMe_csv.xlsx",
+   "small": [
+    "ICIO2021_1995-1999.zip",
+    "ICIO2021_2000-2004.zip",
+    "ICIO2021_2005-2009.zip",
+    "ICIO2021_2010-2014.zip",
+    "ICIO2021_2015-2018.zip"
+   ],
+   "extended": [],
+   "robjects": [
+    "ICIO2021econA.zip",
+    "ICIO2021econB.zip",
+    "ICIO2021econVB.zip",
+    "ICIO2021econZ.zip",
+    "ICIO2021econOTHER.zip"
+   ],
+   "expected_bytes": {
+    "ICIO2021_1995-1999.zip": 107218993,
+    "ICIO2021_2000-2004.zip": 111516987,
+    "ICIO2021_2005-2009.zip": 119779413,
+    "ICIO2021_2010-2014.zip": 122833597,
+    "ICIO2021_2015-2018.zip": 98803107
+   },
+   "release_date_source": "The methodology report 'Development of the OECD Inter Country Input-Output Database 2021' sits under the OECD's 2021/10 publication path (October 2021). 2021-11-01 is kept as the later, conservative date."
+  },
+  "2018": {
+   "release_date": "2018-12-01",
+   "release_date_confirmed": true,
+   "reference_years": [
+    2005,
+    2015
+   ],
+   "industries": 36,
+   "isic": "Rev.4",
+   "notes": "Earliest edition still hosted. This is the binding constraint on the honest point-in-time sample - see fetch_icio.py.",
+   "readme_small": "ICIO2018_ReadMe_csv.xlsx",
+   "small": [
+    "ICIO2018_2005.zip",
+    "ICIO2018_2006.zip",
+    "ICIO2018_2007.zip",
+    "ICIO2018_2008.zip",
+    "ICIO2018_2009.zip",
+    "ICIO2018_2010.zip",
+    "ICIO2018_2011.zip",
+    "ICIO2018_2012.zip",
+    "ICIO2018_2013.zip",
+    "ICIO2018_2014.zip",
+    "ICIO2018_2015.zip"
+   ],
+   "extended": [],
+   "robjects": [],
+   "release_date_source": "OECD STI Working Paper 2018/15 'Development of the OECD Inter Country Input-Output Database 2018' carries a publication date of 2018-06-17. The DATA release is conventionally dated December 2018 and this file keeps the LATER date deliberately: the vintage store resolves the latest edition whose release date PRECEDES the formation date, so a later date means an older edition is used for longer, which is the conservative direction for look-ahead."
+  }
+ }
+}

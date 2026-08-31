@@ -1,0 +1,205 @@
+<title>What a "geographic" segment says</title>
+<style>
+:root{--bg:#fcfcfb;--surface:#fff;--ink:#0b0b0b;--ink2:#52514e;--ink3:#87857e;
+ --line:#e3e2dd;--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100;--s5:#e87ba4;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141413;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;--ink3:#8b8a80;
+ --line:#33322e;--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s5:#d55181;}}
+:root[data-theme="dark"]{--bg:#141413;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;
+ --ink3:#8b8a80;--line:#33322e;--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s5:#d55181;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ -webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:48px 24px 72px}
+h1{font-size:30px;line-height:1.25;margin:0 0 12px;letter-spacing:-.02em}
+.sub{color:var(--ink2);margin:0 0 8px;font-size:17px}
+.meta{color:var(--ink3);font-size:13px;margin:0 0 40px}
+h2{font-size:19px;margin:0 0 4px;letter-spacing:-.01em}
+.note{color:var(--ink2);font-size:14px;margin:0 0 20px;max-width:66ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+ padding:22px 20px 14px;margin:0 0 34px}
+.kpis{display:flex;flex-wrap:wrap;gap:26px;margin:0 0 38px}
+.kpi{min-width:150px}
+.kpi .n{font-size:29px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.kpi .l{color:var(--ink2);font-size:13px;margin-top:2px;max-width:22ch}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.ax{fill:var(--ink3);font-size:11px}
+.gl{stroke:var(--line);stroke-width:1}
+.lg{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0 0;font-size:13px;color:var(--ink2)}
+.lg span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;border-radius:3px;flex:none}
+.tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .1s;
+ background:var(--surface);border:1px solid var(--line);border-radius:8px;
+ padding:9px 11px;font-size:12.5px;color:var(--ink);box-shadow:0 6px 22px rgba(0,0,0,.16);z-index:9}
+.tip b{font-weight:600}
+.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;font-style:normal}
+details{margin:6px 0 0;font-size:13px;color:var(--ink2)}
+summary{cursor:pointer;color:var(--ink2)}
+table{border-collapse:collapse;margin-top:12px;font-size:12px;width:100%}
+th,td{padding:3px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.foot{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
+.foot b{color:var(--ink2);font-weight:600}
+</style>
+<div class="wrap">
+<h1>What a &ldquo;geographic&rdquo; segment actually says</h1>
+<p class="sub">43% of geographic segment disclosure does not resolve to a single
+country &mdash; and in 2024 the Cayman Islands appear in more of them than Japan.</p>
+<p class="meta">Compustat Historical Segments (<code>compseg.wrds_segmerged</code>),
+geographic segments only, restated rows removed. 1998&ndash;2024. 2025 12,501 rows; 2026 1,038 rows - against about 13,278 a year through 2024. Compustat backfills, so the most recent fiscal years in any extract are short; they are plotted and every headline figure on this page is taken from 2024, the last year believed complete.
+Country&ndash;label classification from this repository&rsquo;s own crosswalk.</p>
+
+<div class="kpis">
+ <div class="kpi"><div class="n" id="k1">&mdash;</div><div class="l">of 2024 labels name a single ICIO economy</div></div>
+ <div class="kpi"><div class="n">2019</div><div class="l">the year Cayman Islands overtook Japan</div></div>
+ <div class="kpi"><div class="n" id="k3">&mdash;</div><div class="l">Cayman rows in 2024, against 207 for Japan</div></div>
+ <div class="kpi"><div class="n">4,194</div><div class="l">distinct labels; 1,147 appear exactly once</div></div>
+</div>
+
+<div class="card">
+ <h2>Composition of geographic segment labels</h2>
+ <p class="note">Share of geographic segment rows per year. Five buckets are
+ plotted; rows classified as the firm&rsquo;s own domestic segment, or carrying a
+ blank label, are not, so the stack sums to 100% from 2000 onward and to
+ 36.6% in 1998 and 81.2% in 1999 &mdash; the tail of the pre-SFAS 131 blank-label
+ regime. A label is
+ &ldquo;country-like&rdquo; only if the crosswalk resolves it to one of ICIO&rsquo;s 81
+ economies. Everything else needs an allocation rule, or is not a place.</p>
+ <div id="c1"></div>
+ <div class="lg" id="l1"></div>
+ <details><summary>Table view</summary><div id="t1"></div></details>
+</div>
+
+<div class="card">
+ <h2>An incorporation domicile, against two economies</h2>
+ <p class="note">Geographic segment rows naming each. The Cayman Islands is a
+ registration domicile, not a place where production happens; it overtook Japan in
+ 2019 and Germany in 2020.</p>
+ <div id="c2"></div>
+ <div class="lg" id="l2"></div>
+ <details><summary>Table view</summary><div id="t2"></div></details>
+</div>
+
+<p class="foot"><b>Read this with the caveats.</b> Before FY1998 the data carries no
+region names at all &mdash; 96.8% of 1976&ndash;1997 rows have a blank label &mdash; so the
+series cannot start earlier. Rows are restated and reappear across fiscal years; only
+originally-sourced rows are kept, which removes 47.7%. The crosswalk covers 201 labels, and the labels it resolves
+reach 92.2% of non-blank rows; the residual is shown as <i>unmapped</i> rather than
+absorbed into countries.</p>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const D={"years":[1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026],"composition":{"country-like":[11.88,45.01,59.38,59.19,58.46,58.55,59.99,60.1,60.07,60.47,60.63,60.66,60.95,60.89,60.98,61.02,60.96,61.16,61.04,60.64,59.34,57.98,57.55,56.92,56.7,56.6,56.95,56.7,49.81],"incorporation domicile":[0.06,0.34,0.43,0.38,0.4,0.41,0.43,0.43,0.46,0.6,0.84,1.22,1.28,1.34,1.39,1.45,1.47,1.47,1.63,1.89,2.09,2.32,2.51,2.75,3.2,3.75,3.83,3.75,3.08],"multi-country region":[9.78,15.62,18.01,18.3,19.1,19.3,18.75,18.88,19.1,18.91,18.75,18.28,18.18,18.18,17.91,17.88,17.86,17.53,17.47,17.58,18.27,18.92,19.06,19.1,18.91,18.39,17.77,17.89,21.58],"not a place":[3.9,11.8,14.75,14.87,14.88,14.57,13.72,13.59,13.24,12.95,12.71,12.77,12.55,12.39,12.33,12.55,12.7,12.7,12.63,12.69,12.76,13.03,13.06,13.17,12.97,12.94,12.89,12.98,16.67],"unmapped":[10.95,8.43,7.25,7.14,6.93,6.99,6.95,6.85,7.0,6.93,6.93,6.95,7.0,7.18,7.36,7.08,7.01,7.13,7.23,7.2,7.53,7.74,7.8,8.04,8.21,8.31,8.54,8.64,8.77]},"counts":{"Cayman Islands":[4,11,16,13,13,13,15,20,25,38,68,110,122,129,137,139,133,126,137,167,187,215,237,264,314,371,384,357,21],"Japan":[170,264,301,304,311,324,332,329,310,302,295,293,287,292,290,275,267,251,245,234,216,210,212,222,224,214,207,205,33],"Germany":[136,250,260,248,243,243,251,260,257,248,248,248,263,261,252,256,254,245,235,231,220,216,213,208,202,201,206,192,9]},"rows_total":[21030,17103,15715,15093,14888,14476,15203,15046,14672,14360,14449,14783,14809,14813,15072,14992,14730,14357,13947,13546,13281,13206,13143,13189,13289,13278,13258,12501,1038],"last_complete_year":2024,"provisional_years":[2026,2025],"kpi_index":26};
+const KEYS=["country-like","incorporation domicile","multi-country region","not a place","unmapped"];
+const COL=["--s1","--s2","--s3","--s4","--s5"];
+const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const tip=document.getElementById("tip");
+const Y=D.years, N=Y.length;
+/* the LAST year in the series is usually incomplete; the generator
+   works out which years are provisional and hands over the index of the
+   last complete one. Reading [N-1] is how the previous page took both
+   headline numbers from its shortest year. */
+const KI=(D.kpi_index!==undefined)?D.kpi_index:N-1;
+document.getElementById("k1").textContent=D.composition["country-like"][KI].toFixed(0)+"%";
+document.getElementById("k3").textContent=D.counts["Cayman Islands"][KI];
+
+function frame(w,h,m){const s=document.createElementNS("http://www.w3.org/2000/svg","svg");
+ s.setAttribute("viewBox",`0 0 ${w} ${h}`);s.setAttribute("role","img");return s;}
+function el(t,a){const e=document.createElementNS("http://www.w3.org/2000/svg",t);
+ for(const k in a)e.setAttribute(k,a[k]);return e;}
+function showTip(x,y,html){tip.innerHTML=html;tip.style.opacity=1;
+ const r=tip.getBoundingClientRect();let L=x+14,T=y-r.height-12;
+ if(L+r.width>innerWidth-8)L=x-r.width-14; if(T<8)T=y+16;
+ tip.style.left=L+"px";tip.style.top=T+"px";}
+const hide=()=>tip.style.opacity=0;
+
+/* ---- chart 1: 100% stacked area ---- */
+(function(){
+ const w=860,h=330,m={t:12,r:64,b:34,l:42};
+ const iw=w-m.l-m.r, ih=h-m.t-m.b;
+ const s=frame(w,h);
+ const X=i=>m.l+iw*i/(N-1), Yv=v=>m.t+ih*(1-v/100);
+ for(let g=0;g<=100;g+=25){const y=Yv(g);
+  s.appendChild(el("line",{x1:m.l,x2:m.l+iw,y1:y,y2:y,class:"gl"}));
+  const t=el("text",{x:m.l-8,y:y+4,class:"ax","text-anchor":"end"});t.textContent=g+"%";s.appendChild(t);}
+ Y.forEach((yr,i)=>{if(yr%5===0||i===N-1){const t=el("text",{x:X(i),y:h-12,class:"ax","text-anchor":"middle"});
+  t.textContent=yr;s.appendChild(t);}});
+ let base=new Array(N).fill(0);
+ KEYS.forEach((k,ki)=>{
+  const top=base.map((b,i)=>b+D.composition[k][i]);
+  let p="M"+X(0)+" "+Yv(top[0]);
+  for(let i=1;i<N;i++)p+=" L"+X(i)+" "+Yv(top[i]);
+  for(let i=N-1;i>=0;i--)p+=" L"+X(i)+" "+Yv(base[i]);
+  s.appendChild(el("path",{d:p+" Z",fill:cssv(COL[ki]),stroke:cssv("--surface"),"stroke-width":2}));
+  /* KI, not N-1: the final year is a partial backfill and the KPI card
+     above this chart already reads from the last complete one. */
+  const mid=(base[KI]+top[KI])/2, seg=top[KI]-base[KI];
+  if(seg>6){const t=el("text",{x:m.l+iw+8,y:Yv(mid)+4,class:"ax"});
+   t.setAttribute("fill",cssv("--ink2"));t.textContent=seg.toFixed(0)+"%";s.appendChild(t);}
+  base=top;});
+ const cx=el("line",{y1:m.t,y2:m.t+ih,class:"gl",stroke:cssv("--ink3"),opacity:0});s.appendChild(cx);
+ s.appendChild(el("rect",{x:m.l,y:m.t,width:iw,height:ih,fill:"transparent"}));
+ s.addEventListener("pointermove",e=>{const r=s.getBoundingClientRect();
+  const i=Math.max(0,Math.min(N-1,Math.round(((e.clientX-r.left)/r.width*w-m.l)/iw*(N-1))));
+  cx.setAttribute("opacity",.5);cx.setAttribute("x1",X(i));cx.setAttribute("x2",X(i));
+  showTip(e.clientX,e.clientY,`<b>${Y[i]}</b> &middot; ${D.rows_total[i].toLocaleString()} rows<br>`+
+   KEYS.map((k,j)=>`<i style="background:${cssv(COL[j])}"></i>${k} ${D.composition[k][i].toFixed(1)}%`).join("<br>"));});
+ s.addEventListener("pointerleave",()=>{hide();cx.setAttribute("opacity",0);});
+ document.getElementById("c1").appendChild(s);
+ document.getElementById("l1").innerHTML=KEYS.map((k,j)=>
+  `<span><i class="sw" style="background:${cssv(COL[j])}"></i>${k}</span>`).join("");
+ let th="<table><tr><th>Year</th>"+KEYS.map(k=>`<th>${k}</th>`).join("")+"<th>rows</th></tr>";
+ Y.forEach((yr,i)=>{th+=`<tr><td>${yr}</td>`+KEYS.map(k=>`<td>${D.composition[k][i].toFixed(1)}%</td>`).join("")+
+  `<td>${D.rows_total[i].toLocaleString()}</td></tr>`;});
+ document.getElementById("t1").innerHTML=th+"</table>";})();
+
+/* ---- chart 2: three lines ---- */
+(function(){
+ const NM=["Cayman Islands","Japan","Germany"], CC=["--s1","--s2","--s3"];
+ const w=860,h=300,m={t:14,r:112,b:34,l:46};
+ const iw=w-m.l-m.r, ih=h-m.t-m.b;
+ const mx=Math.max(...NM.flatMap(k=>D.counts[k]));
+ const top=Math.ceil(mx/100)*100;
+ const s=frame(w,h);
+ const X=i=>m.l+iw*i/(N-1), Yv=v=>m.t+ih*(1-v/top);
+ for(let g=0;g<=top;g+=100){const y=Yv(g);
+  s.appendChild(el("line",{x1:m.l,x2:m.l+iw,y1:y,y2:y,class:"gl"}));
+  const t=el("text",{x:m.l-8,y:y+4,class:"ax","text-anchor":"end"});t.textContent=g;s.appendChild(t);}
+ Y.forEach((yr,i)=>{if(yr%5===0||i===N-1){const t=el("text",{x:X(i),y:h-12,class:"ax","text-anchor":"middle"});
+  t.textContent=yr;s.appendChild(t);}});
+/* derived, not typed: the first year Cayman exceeds Japan. The prose was
+    templated and this line was not, so they agreed only by luck. */
+ const xj=(()=>{for(let i=0;i<N;i++)if(D.counts["Cayman Islands"][i]>D.counts["Japan"][i])return i;return -1;})();
+ const xi=xj;
+ s.appendChild(el("line",{x1:X(xi),x2:X(xi),y1:m.t,y2:m.t+ih,stroke:cssv("--ink3"),
+  "stroke-width":1,"stroke-dasharray":"3 3",opacity:.55}));
+ const an=el("text",{x:X(xi)+6,y:m.t+13,class:"ax"});an.setAttribute("fill",cssv("--ink2"));
+ an.textContent=Y[xi]+": Cayman overtakes Japan";s.appendChild(an);
+ NM.forEach((k,ki)=>{const v=D.counts[k];
+  let p="M"+X(0)+" "+Yv(v[0]);for(let i=1;i<N;i++)p+=" L"+X(i)+" "+Yv(v[i]);
+  s.appendChild(el("path",{d:p,fill:"none",stroke:cssv(CC[ki]),"stroke-width":2,
+   "stroke-linejoin":"round","stroke-linecap":"round"}));
+  /* label the last COMPLETE year, not the last plotted one - the final year
+     is usually a partial backfill and annotating it states a number the page
+     elsewhere says not to use. */
+  s.appendChild(el("circle",{cx:X(KI),cy:Yv(v[KI]),r:4,fill:cssv(CC[ki]),
+   stroke:cssv("--surface"),"stroke-width":2}));
+  const t=el("text",{x:m.l+iw+10,y:Yv(v[KI])+4,class:"ax"});
+  t.setAttribute("fill",cssv("--ink2"));
+  t.textContent=k+" "+v[KI]+" ("+Y[KI]+")";s.appendChild(t);});
+ const cx=el("line",{y1:m.t,y2:m.t+ih,class:"gl",stroke:cssv("--ink3"),opacity:0});s.appendChild(cx);
+ s.appendChild(el("rect",{x:m.l,y:m.t,width:iw,height:ih,fill:"transparent"}));
+ s.addEventListener("pointermove",e=>{const r=s.getBoundingClientRect();
+  const i=Math.max(0,Math.min(N-1,Math.round(((e.clientX-r.left)/r.width*w-m.l)/iw*(N-1))));
+  cx.setAttribute("opacity",.5);cx.setAttribute("x1",X(i));cx.setAttribute("x2",X(i));
+  showTip(e.clientX,e.clientY,`<b>${Y[i]}</b><br>`+NM.map((k,j)=>
+   `<i style="background:${cssv(CC[j])}"></i>${k} ${D.counts[k][i]}`).join("<br>"));});
+ s.addEventListener("pointerleave",()=>{hide();cx.setAttribute("opacity",0);});
+ document.getElementById("c2").appendChild(s);
+ document.getElementById("l2").innerHTML=NM.map((k,j)=>
+  `<span><i class="sw" style="background:${cssv(CC[j])}"></i>${k}</span>`).join("");
+ let th="<table><tr><th>Year</th>"+NM.map(k=>`<th>${k}</th>`).join("")+"</tr>";
+ Y.forEach((yr,i)=>{th+=`<tr><td>${yr}</td>`+NM.map(k=>`<td>${D.counts[k][i]}</td>`).join("")+"</tr>";});
+ document.getElementById("t2").innerHTML=th+"</table>";})();
+</script>

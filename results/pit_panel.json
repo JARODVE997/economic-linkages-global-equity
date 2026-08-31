@@ -1,0 +1,562 @@
+{
+  "years": [
+    1996,
+    2024
+  ],
+  "lag_months": 12,
+  "two_route": {
+    "both_resolve": 547922,
+    "agree": 542592,
+    "disagree": 5330,
+    "disagree_share": 0.00972766196648428,
+    "naics_only": 536670,
+    "sic_only": 112896,
+    "sic_basis": {
+      "no_sic": 480927,
+      "sic_unmapped": 709682,
+      "sic2_majorgroup": 63795,
+      "sic4": 597023
+    },
+    "chance_agreement": 0.07926695031963876,
+    "shared_tail_caveat": "Both routes end in the same NAICS2017 -> ISIC -> ICIO map, so an error there cancels and is NOT tested. This measures the vendor's two classifications of one firm-year plus the SIC -> NAICS chain. See DEF-059.",
+    "largest_disagreements": {
+      "Q | K": 370,
+      "K | N": 175,
+      "G | C26": 162,
+      "J58T60 | J62_63": 141,
+      "G | H49": 136,
+      "J58T60 | K": 123,
+      "C26 | C28": 122,
+      "N | F": 85,
+      "H49 | B06": 84,
+      "M | C26": 84,
+      "C28 | C13T15": 82,
+      "M | C21": 81,
+      "R | I": 78,
+      "E | G": 75,
+      "J62_63 | C26": 67,
+      "K | G": 64,
+      "C26 | G": 59,
+      "G | F": 56,
+      "L | F": 55,
+      "C27 | C28": 53,
+      "G | D": 50,
+      "C27 | C26": 49,
+      "J58T60 | C26": 48,
+      "C20 | C21": 46,
+      "J58T60 | G": 45
+    },
+    "note": "NAICS and SIC on the same Compustat fiscal-year record, each mapped to ICIO by its own published concordance chain. This is the industry sensitivity measure DEF-017 promised and the two Census ISIC files could not provide. Route coverage failures are reported separately and are not disagreement."
+  },
+  "survivorship_test": {
+    "alive_after": "2022",
+    "survivors": {
+      "compared": 399347,
+      "disagree": 24881,
+      "share": 0.06230421162547859
+    },
+    "exits": {
+      "compared": 612562,
+      "disagree": 14131,
+      "share": 0.023068685292264295
+    },
+    "by_year": {
+      "1996": {
+        "survivors": [
+          2590,
+          425
+        ],
+        "exits": [
+          11627,
+          812
+        ]
+      },
+      "1997": {
+        "survivors": [
+          3012,
+          479
+        ],
+        "exits": [
+          12745,
+          853
+        ]
+      },
+      "1998": {
+        "survivors": [
+          3678,
+          623
+        ],
+        "exits": [
+          13923,
+          868
+        ]
+      },
+      "1999": {
+        "survivors": [
+          4198,
+          702
+        ],
+        "exits": [
+          15123,
+          868
+        ]
+      },
+      "2000": {
+        "survivors": [
+          4658,
+          753
+        ],
+        "exits": [
+          16101,
+          876
+        ]
+      },
+      "2001": {
+        "survivors": [
+          5069,
+          774
+        ],
+        "exits": [
+          16676,
+          854
+        ]
+      },
+      "2002": {
+        "survivors": [
+          5451,
+          814
+        ],
+        "exits": [
+          17095,
+          811
+        ]
+      },
+      "2003": {
+        "survivors": [
+          6519,
+          986
+        ],
+        "exits": [
+          17995,
+          797
+        ]
+      },
+      "2004": {
+        "survivors": [
+          7174,
+          1054
+        ],
+        "exits": [
+          18590,
+          731
+        ]
+      },
+      "2005": {
+        "survivors": [
+          7616,
+          1075
+        ],
+        "exits": [
+          19115,
+          684
+        ]
+      },
+      "2006": {
+        "survivors": [
+          10558,
+          1263
+        ],
+        "exits": [
+          20866,
+          727
+        ]
+      },
+      "2007": {
+        "survivors": [
+          11412,
+          1324
+        ],
+        "exits": [
+          21454,
+          704
+        ]
+      },
+      "2008": {
+        "survivors": [
+          12755,
+          1181
+        ],
+        "exits": [
+          21871,
+          494
+        ]
+      },
+      "2009": {
+        "survivors": [
+          13924,
+          1119
+        ],
+        "exits": [
+          22543,
+          423
+        ]
+      },
+      "2010": {
+        "survivors": [
+          14618,
+          1109
+        ],
+        "exits": [
+          22909,
+          399
+        ]
+      },
+      "2011": {
+        "survivors": [
+          15287,
+          1086
+        ],
+        "exits": [
+          23290,
+          389
+        ]
+      },
+      "2012": {
+        "survivors": [
+          16282,
+          1103
+        ],
+        "exits": [
+          23698,
+          375
+        ]
+      },
+      "2013": {
+        "survivors": [
+          17498,
+          1109
+        ],
+        "exits": [
+          24205,
+          350
+        ]
+      },
+      "2014": {
+        "survivors": [
+          18373,
+          990
+        ],
+        "exits": [
+          24603,
+          313
+        ]
+      },
+      "2015": {
+        "survivors": [
+          19104,
+          880
+        ],
+        "exits": [
+          24708,
+          250
+        ]
+      },
+      "2016": {
+        "survivors": [
+          19754,
+          855
+        ],
+        "exits": [
+          24785,
+          233
+        ]
+      },
+      "2017": {
+        "survivors": [
+          20378,
+          825
+        ],
+        "exits": [
+          24785,
+          207
+        ]
+      },
+      "2018": {
+        "survivors": [
+          20827,
+          785
+        ],
+        "exits": [
+          24815,
+          185
+        ]
+      },
+      "2019": {
+        "survivors": [
+          21217,
+          754
+        ],
+        "exits": [
+          24868,
+          169
+        ]
+      },
+      "2020": {
+        "survivors": [
+          21493,
+          704
+        ],
+        "exits": [
+          24844,
+          162
+        ]
+      },
+      "2021": {
+        "survivors": [
+          21828,
+          651
+        ],
+        "exits": [
+          24826,
+          150
+        ]
+      },
+      "2022": {
+        "survivors": [
+          23498,
+          642
+        ],
+        "exits": [
+          24834,
+          149
+        ]
+      },
+      "2023": {
+        "survivors": [
+          24713,
+          486
+        ],
+        "exits": [
+          24834,
+          149
+        ]
+      },
+      "2024": {
+        "survivors": [
+          25863,
+          330
+        ],
+        "exits": [
+          24834,
+          149
+        ]
+      }
+    }
+  },
+  "firm_years": 1851427,
+  "basis": {
+    "no_naics": 346432,
+    "naics3_as_given": 27634,
+    "naics6": 804915,
+    "naics2_truncated": 24647,
+    "naics3_truncated": 26728,
+    "naics_unmapped": 278132,
+    "naics5_truncated": 49930,
+    "naics4_as_given": 104773,
+    "naics_ambiguous": 142271,
+    "naics4_truncated": 15906,
+    "naics5_as_given": 26510,
+    "no_pit_code": 944434,
+    "naics2_as_given": 3549
+  },
+  "gvkey_years_considered": 2795861,
+  "basis_denominator": {
+    "no_naics": "firm_years",
+    "naics3_as_given": "firm_years",
+    "naics6": "firm_years",
+    "naics2_truncated": "firm_years",
+    "naics3_truncated": "firm_years",
+    "naics_unmapped": "firm_years",
+    "naics5_truncated": "firm_years",
+    "naics4_as_given": "firm_years",
+    "naics_ambiguous": "firm_years",
+    "naics4_truncated": "firm_years",
+    "naics5_as_given": "firm_years",
+    "no_pit_code": "gvkey_years_considered",
+    "naics2_as_given": "firm_years"
+  },
+  "comparable": 1011909,
+  "agree": 972897,
+  "disagree": 39012,
+  "disagree_share": 0.0385528738256108,
+  "static_only": 141723,
+  "pit_only": 72683,
+  "neither": 625112,
+  "largest_misclassifications": {
+    "L -> K": 1783,
+    "J62_63 -> J58T60": 748,
+    "J58T60 -> J62_63": 708,
+    "G -> C26": 572,
+    "C26 -> G": 438,
+    "J62_63 -> C26": 396,
+    "C21 -> G": 391,
+    "C10T12 -> G": 389,
+    "C26 -> J62_63": 383,
+    "M -> J58T60": 360,
+    "C21 -> M": 357,
+    "C26 -> C27": 356,
+    "G -> C21": 347,
+    "J58T60 -> C26": 325,
+    "C21 -> C26": 307,
+    "G -> K": 295,
+    "G -> J58T60": 290,
+    "J62_63 -> G": 262,
+    "D -> G": 262,
+    "C27 -> C26": 262,
+    "N -> G": 261,
+    "M -> G": 261,
+    "C26 -> J58T60": 251,
+    "G -> J62_63": 248,
+    "N -> J58T60": 247
+  },
+  "disagreement_by_year": {
+    "1996": {
+      "compared": 14217,
+      "disagree": 1237
+    },
+    "1997": {
+      "compared": 15757,
+      "disagree": 1332
+    },
+    "1998": {
+      "compared": 17601,
+      "disagree": 1491
+    },
+    "1999": {
+      "compared": 19321,
+      "disagree": 1570
+    },
+    "2000": {
+      "compared": 20759,
+      "disagree": 1629
+    },
+    "2001": {
+      "compared": 21745,
+      "disagree": 1628
+    },
+    "2002": {
+      "compared": 22546,
+      "disagree": 1625
+    },
+    "2003": {
+      "compared": 24514,
+      "disagree": 1783
+    },
+    "2004": {
+      "compared": 25764,
+      "disagree": 1785
+    },
+    "2005": {
+      "compared": 26731,
+      "disagree": 1759
+    },
+    "2006": {
+      "compared": 31424,
+      "disagree": 1990
+    },
+    "2007": {
+      "compared": 32866,
+      "disagree": 2028
+    },
+    "2008": {
+      "compared": 34626,
+      "disagree": 1675
+    },
+    "2009": {
+      "compared": 36467,
+      "disagree": 1542
+    },
+    "2010": {
+      "compared": 37527,
+      "disagree": 1508
+    },
+    "2011": {
+      "compared": 38577,
+      "disagree": 1475
+    },
+    "2012": {
+      "compared": 39980,
+      "disagree": 1478
+    },
+    "2013": {
+      "compared": 41703,
+      "disagree": 1459
+    },
+    "2014": {
+      "compared": 42976,
+      "disagree": 1303
+    },
+    "2015": {
+      "compared": 43812,
+      "disagree": 1130
+    },
+    "2016": {
+      "compared": 44539,
+      "disagree": 1088
+    },
+    "2017": {
+      "compared": 45163,
+      "disagree": 1032
+    },
+    "2018": {
+      "compared": 45642,
+      "disagree": 970
+    },
+    "2019": {
+      "compared": 46085,
+      "disagree": 923
+    },
+    "2020": {
+      "compared": 46337,
+      "disagree": 866
+    },
+    "2021": {
+      "compared": 46654,
+      "disagree": 801
+    },
+    "2022": {
+      "compared": 48332,
+      "disagree": 791
+    },
+    "2023": {
+      "compared": 49547,
+      "disagree": 635
+    },
+    "2024": {
+      "compared": 50697,
+      "disagree": 479
+    }
+  },
+  "note": "`disagree` is the share of firm-years where the header NAICS and the dated NAICS map to different ICIO industries. It is a measurement of the look-ahead the static map carries, not an error in either source.",
+  "vendor_file_sensitivity": {
+    "measured": true,
+    "both_arms_resolve": 1099,
+    "different_icio_cell": 298,
+    "share": 0.2712,
+    "share_of_panel": 0.000161,
+    "panel_firm_years": 1851427,
+    "note": "comp.funda vs comp.g_funda on the same gvkey+datadate. `share` is CONDITIONAL on the two files disagreeing and both codes resolving - it is not a panel-wide exposure, which is `share_of_panel`. The arms overlap on only 14,923 of 1.4m rows. DEF-066.",
+    "top_pairs": {
+      "J58T60 | J62_63": 57,
+      "N | M": 29,
+      "C21 | M": 27,
+      "K | J58T60": 18,
+      "C26 | C31T33": 10,
+      "N | H50": 10,
+      "N | C26": 10,
+      "C24B | B07": 9,
+      "B08 | C23": 9,
+      "C26 | C21": 8
+    }
+  }
+}

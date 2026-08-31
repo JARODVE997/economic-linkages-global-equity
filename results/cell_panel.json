@@ -1,0 +1,195 @@
+{
+  "firm_years": 1851427,
+  "industry_basis": {
+    "no_naics": 346432,
+    "pit": 1084592,
+    "naics_unmapped": 278132,
+    "naics_ambiguous": 142271
+  },
+  "firm_years_not_in_static_map": 90370,
+  "firm_years_not_in_static_map_by_year": {
+    "1996": 665,
+    "1997": 699,
+    "1998": 740,
+    "1999": 777,
+    "2000": 838,
+    "2001": 923,
+    "2002": 981,
+    "2003": 1107,
+    "2004": 1222,
+    "2005": 1342,
+    "2006": 1530,
+    "2007": 1761,
+    "2008": 2179,
+    "2009": 2421,
+    "2010": 2606,
+    "2011": 2907,
+    "2012": 3268,
+    "2013": 3482,
+    "2014": 3706,
+    "2015": 3978,
+    "2016": 4308,
+    "2017": 4632,
+    "2018": 5002,
+    "2019": 5381,
+    "2020": 5726,
+    "2021": 6171,
+    "2022": 6762,
+    "2023": 7300,
+    "2024": 7956
+  },
+  "static_map_note": "a gvkey with no row in firm_cells.csv.gz has no country here, so it can have no cell. It is not a ROW exclusion and is counted separately: apply_cell_map.py restricts to common equity (tpci == '0') and fetch_pit_classification.py does not, so the two gvkey sets need not nest. REV-012.",
+  "cells_possible": 4000,
+  "country_is_point_in_time": false,
+  "country_note": "`fic`/`loc` are back-filled header fields with zero observed changes in 39 years; no dated country of incorporation exists in this subscription. DEF-051.",
+  "fallback_note": "`industry` carries the point-in-time value only. The header value is in `industry_static` and is NOT substituted, because its error is 2.7x larger for survivors and silently reintroducing it would defeat the purpose of this file.",
+  "by_year": {
+    "1996": {
+      "placed": 15144,
+      "cells": 809,
+      "singletons": 297
+    },
+    "1997": {
+      "placed": 16766,
+      "cells": 952,
+      "singletons": 340
+    },
+    "1998": {
+      "placed": 18745,
+      "cells": 1125,
+      "singletons": 365
+    },
+    "1999": {
+      "placed": 20591,
+      "cells": 1181,
+      "singletons": 367
+    },
+    "2000": {
+      "placed": 22070,
+      "cells": 1225,
+      "singletons": 373
+    },
+    "2001": {
+      "placed": 23107,
+      "cells": 1270,
+      "singletons": 383
+    },
+    "2002": {
+      "placed": 23914,
+      "cells": 1301,
+      "singletons": 377
+    },
+    "2003": {
+      "placed": 26043,
+      "cells": 1390,
+      "singletons": 377
+    },
+    "2004": {
+      "placed": 27337,
+      "cells": 1419,
+      "singletons": 379
+    },
+    "2005": {
+      "placed": 28278,
+      "cells": 1440,
+      "singletons": 386
+    },
+    "2006": {
+      "placed": 32985,
+      "cells": 1777,
+      "singletons": 468
+    },
+    "2007": {
+      "placed": 34426,
+      "cells": 1827,
+      "singletons": 479
+    },
+    "2008": {
+      "placed": 36065,
+      "cells": 1857,
+      "singletons": 466
+    },
+    "2009": {
+      "placed": 37833,
+      "cells": 1886,
+      "singletons": 460
+    },
+    "2010": {
+      "placed": 38819,
+      "cells": 1907,
+      "singletons": 457
+    },
+    "2011": {
+      "placed": 39879,
+      "cells": 1928,
+      "singletons": 460
+    },
+    "2012": {
+      "placed": 41359,
+      "cells": 1954,
+      "singletons": 474
+    },
+    "2013": {
+      "placed": 43096,
+      "cells": 1976,
+      "singletons": 482
+    },
+    "2014": {
+      "placed": 44320,
+      "cells": 2003,
+      "singletons": 497
+    },
+    "2015": {
+      "placed": 45120,
+      "cells": 2013,
+      "singletons": 502
+    },
+    "2016": {
+      "placed": 45857,
+      "cells": 2017,
+      "singletons": 490
+    },
+    "2017": {
+      "placed": 46517,
+      "cells": 2021,
+      "singletons": 490
+    },
+    "2018": {
+      "placed": 47005,
+      "cells": 2021,
+      "singletons": 492
+    },
+    "2019": {
+      "placed": 47444,
+      "cells": 2025,
+      "singletons": 497
+    },
+    "2020": {
+      "placed": 47689,
+      "cells": 2019,
+      "singletons": 490
+    },
+    "2021": {
+      "placed": 48002,
+      "cells": 2018,
+      "singletons": 489
+    },
+    "2022": {
+      "placed": 49809,
+      "cells": 2045,
+      "singletons": 486
+    },
+    "2023": {
+      "placed": 49697,
+      "cells": 2052,
+      "singletons": 486
+    },
+    "2024": {
+      "placed": 50382,
+      "cells": 2066,
+      "singletons": 476
+    }
+  },
+  "cells_usable_cross_section": 1568,
+  "min_years_for_usable": 6
+}

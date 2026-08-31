@@ -1,0 +1,189 @@
+{
+  "max_country_share_bound": 0.6,
+  "big_return_threshold": 1.0,
+  "portfolio_month": {
+    "rows": 549729,
+    "levels": {
+      "cell": 509938,
+      "country": 23360,
+      "industry": 16431
+    },
+    "dupes": 0,
+    "ret_at_or_below_minus_one": 0,
+    "worst_return": [
+      -0.99982176,
+      "cell",
+      "DNK_C16",
+      "2003-12"
+    ],
+    "big_returns": 542,
+    "nonpositive_cap": 0,
+    "nonpositive_firms": 0,
+    "stale_gt_firms": 0,
+    "tiny_per_firm_cap": 2154,
+    "fully_stale_cell_months": 2298,
+    "cell_months": 509938,
+    "cap_return_identity_violations": 3708,
+    "identity_by_month_number": {
+      "03": 310,
+      "10": 318,
+      "11": 365,
+      "08": 253,
+      "06": 276,
+      "12": 318,
+      "04": 350,
+      "01": 335,
+      "02": 345,
+      "05": 268,
+      "07": 292,
+      "09": 278
+    },
+    "zero_run": 0,
+    "frozen_cells": 1,
+    "frozen_examples": [
+      [
+        "RUS_H49",
+        "2015-01"
+      ]
+    ],
+    "fully_stale_share_pre_2016_02": 0.0039125264390562735,
+    "fully_stale_share_from_2016_02": 0.010822298758751667,
+    "country_share_over_bound": 100,
+    "max_country_share": {
+      "share": 0.8456431145462272,
+      "country": "BRA",
+      "month": "1997-07",
+      "country_cap_usd": 93567086000000.0,
+      "world_cap_usd": 110646068525264.56
+    },
+    "months": 348
+  },
+  "network_signal": {
+    "rows": 1086312,
+    "component_shares_over_one": 12,
+    "worst_share_sum": [
+      1.01689435457,
+      "ESP_H51",
+      "2021-01"
+    ],
+    "negative_weight": 0,
+    "w_all_not_the_sum": 0,
+    "coverage_out_of_range": 0,
+    "n_cells": 1561,
+    "n_months": 348
+  },
+  "disclosed": {
+    "country_share_over_bound": {
+      "bound": 150,
+      "consequence": "Brazilian capitalisation is wrong by a factor of order 100 before 2016-06 - a vendor units defect, most consistent with per-1,000-share quoting. It inflates the VALUE-WEIGHTED industry control and the measured size of the 2016 break. The headline foi_do coefficient is robust to it: dropping Brazil moves it from 0.0636 (t 5.26) to 0.0646 (t 5.33). See README.md and REV-013 \u00a79."
+    },
+    "cap_return_identity_violations": {
+      "bound": 4200,
+      "consequence": "3,708 of 466,315 ADJACENT same-firm-count pairs (0.79%) where the change in capitalisation cannot be reconciled with the reported return by more than a factor of two; 338 exceed a factor of five and 127 a factor of ten. Value weights are therefore discontinuous at those cell-months. The independent forensic pass that first raised this reported 630 and a 3.2x December concentration; NEITHER survived re-measurement under the definition stated here - the December share is 8.6% against the 8.3% a flat calendar gives, which is nothing. The count is quoted from this module and the definition is written down precisely because the two passes disagreed. REV-013."
+    },
+    "frozen_cells": {
+      "bound": 5,
+      "consequence": "cells whose return is exactly zero for 24 or more consecutive months with an unchanging capitalisation - a suspended security carried as a live portfolio. One: RUS_H49, 59 months from 2013-01. The default max_stale of 1.0 does not screen it; the 0.25 screen does, and is a committed specification."
+    },
+    "tiny_per_firm_cap": {
+      "bound": 2500,
+      "consequence": "cell-months whose capitalisation per firm is below $1m. FX or units failures rather than genuine microcaps. They carry ~zero value weight, so they do not move a vw result, but they do contaminate equal-weighted and firm-count screens."
+    },
+    "component_shares_over_one": {
+      "bound": 20,
+      "consequence": "cell-months where the three signal components sum to more than 1.0 - an ICIO row-normalisation residual. Twelve rows of 1,086,312, all one cell in one year, at 1.0169."
+    },
+    "big_returns": {
+      "bound": 700,
+      "consequence": "cell-months with a return above +100%. Defensible for a one-firm microcap cell and left unwinsorised deliberately, but counted here because a Fama-MacBeth cross-section is sensitive to them."
+    },
+    "fully_stale_cell_months": {
+      "bound": 2600,
+      "consequence": "cell-months in the headline-eligible sample (two firms or more) in which every constituent firm carried a stale price. The share rises from 0.4% before the 2016 break to 1.1% after; staleness induces cross-autocorrelation, so a RISING stale share works AGAINST the reported decline rather than explaining it."
+    }
+  },
+  "verdict": {
+    "big_returns": {
+      "count": 542,
+      "state": "disclosed"
+    },
+    "cap_return_identity_violations": {
+      "count": 3708,
+      "state": "disclosed"
+    },
+    "component_shares_over_one": {
+      "count": 12,
+      "state": "disclosed"
+    },
+    "country_share_over_bound": {
+      "count": 100,
+      "state": "disclosed"
+    },
+    "coverage_out_of_range": {
+      "count": 0,
+      "state": "OK"
+    },
+    "dupes": {
+      "count": 0,
+      "state": "OK"
+    },
+    "frozen_cells": {
+      "count": 1,
+      "state": "disclosed"
+    },
+    "fully_stale_cell_months": {
+      "count": 2298,
+      "state": "disclosed"
+    },
+    "negative_weight": {
+      "count": 0,
+      "state": "OK"
+    },
+    "nonpositive_cap": {
+      "count": 0,
+      "state": "OK"
+    },
+    "nonpositive_firms": {
+      "count": 0,
+      "state": "OK"
+    },
+    "ret_at_or_below_minus_one": {
+      "count": 0,
+      "state": "OK"
+    },
+    "stale_gt_firms": {
+      "count": 0,
+      "state": "OK"
+    },
+    "tiny_per_firm_cap": {
+      "count": 2154,
+      "state": "disclosed"
+    },
+    "w_all_not_the_sum": {
+      "count": 0,
+      "state": "OK"
+    }
+  },
+  "n_hard": 0,
+  "n_grown": 0,
+  "n_new": 0,
+  "_provenance": {
+    "script": "panel_forensics.py",
+    "script_sha256": "03d9c436b0f19ea9",
+    "written_at": "2026-08-28T22:29:02",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-28T15:28:43",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-28T15:28:44",
+        "sha256": "e02dbc01e33615f0"
+      }
+    }
+  },
+  "variant": null
+}

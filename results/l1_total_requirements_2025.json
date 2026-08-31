@@ -1,0 +1,13 @@
+[
+  {
+    "edition": "2025",
+    "year": 2022,
+    "n_cells": 4050,
+    "max_column_sum_A": 1.205329825413141,
+    "validation_median_rel": 2.6489734738834805e-06,
+    "validation_signed_median": 4.132800703862398e-07,
+    "validation_passed": true,
+    "domestic_share_direct": 0.6353946019702053,
+    "domestic_share_total": 0.4731361527134111
+  }
+]
