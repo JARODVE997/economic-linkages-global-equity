@@ -1,0 +1,28 @@
+# NO LINE-ENDING NORMALISATION. ANYWHERE.
+#
+# This repository content-addresses its own source: `results/manifest_scripts.csv`
+# records a SHA-256 for every .py, .ps1 and reference .csv, and check [4]
+# compares - it does not regenerate. Git's default `text=auto` rewrites line
+# endings on checkout, so a fresh clone gets bytes that differ from the ones
+# the manifest was written against.
+#
+# Measured, not assumed: with `* text=auto` and per-extension eol rules,
+# cloning this repository broke 11 of the then-50 hashed files - all seven .ps1
+# drivers and four reference tables - so `python src/check_repo.py` FAILED on
+# a clean clone of a repository that passes in place. The gate whose whole
+# purpose is to be run before every commit would have greeted every new
+# reader with a red wall. See DEF-087.
+#
+# `-text` means: store the bytes, hand back the bytes. A Windows editor that
+# introduces CRLF into a .py will now change that file's hash and check [4]
+# will say so, which is the correct behaviour for a repository that treats a
+# hash as the record.
+* -text
+
+# Marked so tooling does not try to diff them; the -text above already
+# guarantees byte fidelity.
+*.zip   binary
+*.xlsx  binary
+*.pdf   binary
+*.gz    binary
+*.npy   binary

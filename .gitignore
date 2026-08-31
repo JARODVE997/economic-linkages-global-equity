@@ -1,0 +1,146 @@
+# ---------------------------------------------------------------------------
+# No vendor bytes in the repository. Ever.
+# WRDS terms of use prohibit redistribution of Compustat/CRSP extracts, and the
+# panel is far too large regardless. The fetch scripts are what gets committed.
+# ---------------------------------------------------------------------------
+data/
+logs/
+*.[cC][sS][vV].[gG][zZ]
+*.[pP][aA][rR][qQ][uU][eE][tT]
+*.[zZ][iI][pP]
+*.[rR][dD][aA][tT][aA]
+
+# Credentials
+.pgpass
+wrds_user.txt
+pgpass.conf
+*.env
+.env
+
+# Phase working directories
+phase*_out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# results/ IS committed: the small aggregated tables the paper cites, plus a
+# manifest_*.csv per raw group recording, for every input file, its SHA-256, its
+# byte count, its source URL and whether it was fetched automatically or
+# downloaded by hand. Nothing large, nothing raw, no vendor bytes.
+#
+# NOTE: these manifests hash the DATA. Hashing the SCRIPT that produced each
+# committed table is a separate control, and it IS built:
+# results/manifest_scripts.csv, compared - not regenerated - by check_repo.py
+# check [4].
+results/*.csv.gz
+results/*.parquet
+
+# Quarantine. Superseded and damaged files are parked here rather than deleted
+# in place, so that a bad fix can be reversed. It holds vendor bytes; it must
+# never be
+# committed.
+_to_delete/
+
+# Transfer scratch. Moving a 388 MB vendor archive between machines means
+# splitting it, and the pieces land here. They are OECD and Hoberg-Phillips
+# bytes with the extension stripped off, which is the one shape check [2]'s
+# vendor rules were least likely to recognise - and the directory existed on
+# only ONE of the two machines this repository is worked on, so the gate ran
+# green on the tree that did not have it for as long as the transfers took.
+# A control that cannot see a directory cannot defend it. REV-014.
+_chunks/
+
+# Vendor documents. The zips were already excluded; these were not, and OECD
+# readmes and annexes are as much vendor material as the tables.
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS]
+*.[pP][dD][fF]
+*.[pP][aA][rR][tT]
+
+# ---------------------------------------------------------------------------
+# KEPT IN STEP WITH check_repo.py's VENDOR_EXT and CREDENTIAL_NAMES.
+# The gate catches a stray vendor file; `git add .` stages it first, so the
+# two lists have to agree. check_repo.py's own comment on that list says
+# "Absence from this list is how a vendor file gets committed" - and this file
+# was missing 25 of the extensions it names, including .dta, the single most
+# likely export from a Stata or pandas session. REV-008.
+# ---------------------------------------------------------------------------
+*.[dD][tT][aA]
+*.[sS][aA][sS]7[bB][dD][aA][tT]
+*.[sS][aA][vV]
+*.[rR][dD][sS]
+*.[pP][kK][lL]
+*.[pP][iI][cC][kK][lL][eE]
+*.[jJ][oO][bB][lL][iI][bB]
+*.[fF][eE][aA][tT][hH][eE][rR]
+*.[oO][rR][cC]
+*.[nN][pP][yY]
+*.[nN][pP][zZ]
+*.[hH]5
+*.[hH][dD][fF]5
+*.[dD][bB]
+*.[sS][qQ][lL][iI][tT][eE]
+*.[sS][qQ][lL][iI][tT][eE]3
+*.[mM][dD][bB]
+*.[aA][cC][cC][dD][bB]
+*.[tT][aA][rR]
+*.[tT][gG][zZ]
+*.7[zZ]
+*.[rR][aA][rR]
+*.[xX][lL][sS][bB]
+*.[tT][sS][vV].[gG][zZ]
+*.[tT][xX][tT].[gG][zZ]
+
+# THIRTEEN OF THE FORTY-FIVE WERE STILL MISSING when this comment already
+# claimed the lists agreed - `.gz` above all, which check_repo.py's own note
+# on VENDOR_EXT singles out as the REV-008 lesson ("`.gz` alone (a gzipped CSV
+# renamed) ... were all missing and all pass `git add .`"). Only `*.csv.gz`,
+# `*.tsv.gz` and `*.txt.gz` were here, so a gzipped extract renamed to
+# anything else staged cleanly. Verified with `git check-ignore` against every
+# member of VENDOR_EXT under `core.ignorecase=true`, the Windows default.
+# DEF-093.
+#
+# AND UNDER `core.ignorecase=false`, WHICH IS WHAT A LINUX CLONE GETS. The
+# verification above was run under the Windows default only, and the rules
+# were plain `*.ext`: on a case-sensitive checkout `*.Rdata` matched neither
+# `.rdata` (which is how `check_repo.VENDOR_EXT` spells it) nor `.RData`
+# (which is R's own default filename), and `EXTRACT.XLSX`, `extract.CSV.GZ`
+# and `x.Parquet` all staged cleanly. Two lists that "agree" only under one
+# filesystem's collation do not agree. Every extension rule is now written as
+# a character class, so the match does not depend on the checkout at all, and
+# both settings were re-verified against all 45 members of VENDOR_EXT. The
+# credential filenames below stay literal: those are names this repository's
+# own scripts write, and `run_phase0.ps1` matches them line for line.
+# REV-012.
+*.[gG][zZ]
+*.[bB][zZ]2
+*.[xX][zZ]
+*.[zZ][sS][tT]
+*.[bB][iI][nN]
+*.[dD][aA][tT]
+*.[jJ][sS][oO][nN][lL]
+*.[nN][dD][jJ][sS][oO][nN]
+*.[aA][rR][rR][oO][wW]
+*.[aA][vV][rR][oO]
+*.[sS][aA][sS]7[bB][cC][aA][tT]
+*.[xX][pP][tT]
+*.[rR][dD][aA]
+
+# Credential filenames check [1] refuses to let past. `*.env` does not match
+# `.env.local`, which is why these are listed one by one.
+.env.local
+pgpass.conf.bak
+secrets.json
+credentials.json
+
+# `config.write_json` serialises to a temporary file beside the target and
+# renames over it, so the artefact is never half-written. A SIGKILL or a host
+# crash between the two leaves the temporary behind, in `results/` - which is
+# the one directory check [8] counts entries in and check [9] walks for JSON.
+# Ignored so a stray never reaches a commit; it still has to be deleted for
+# the gate to pass, which is the right way round. REV-012.
+.tmp-*.json
