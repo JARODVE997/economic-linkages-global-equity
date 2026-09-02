@@ -1,0 +1,41 @@
+{
+  "numeraire": "local",
+  "firm_months_read": 12084537,
+  "firm_months_used": 8678082,
+  "firm_months_no_return": 214422,
+  "firm_months_no_cell": 3007107,
+  "firm_months_no_classification": 3002085,
+  "firm_months_row_country": 189948,
+  "portfolio_months": {
+    "cell": 508118,
+    "country": 23355,
+    "industry": 16431
+  },
+  "distinct_keys": {
+    "cell": 2107,
+    "country": 72,
+    "industry": 49
+  },
+  "weighting": "value weights use mktcap_usd_lag, the start-of-month capitalisation; equal weights are emitted alongside rather than instead",
+  "_provenance": {
+    "script": "build_cell_returns.py",
+    "script_sha256": "18bb36a3a759f7bc",
+    "written_at": "2026-08-30T16:41:39",
+    "hashed": true,
+    "inputs": {
+      "returns_monthly.csv.gz": {
+        "bytes": 245966807,
+        "mtime": "2026-08-26T13:53:48",
+        "sha256": "6b0722a38ed5d2d8"
+      },
+      "firm_cell_year.csv.gz": {
+        "bytes": 7589571,
+        "mtime": "2026-08-26T23:10:45",
+        "sha256": "d1f2115423a83c1e"
+      }
+    }
+  },
+  "variant": {
+    "numeraire": "local"
+  }
+}

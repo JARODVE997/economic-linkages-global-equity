@@ -1,0 +1,385 @@
+{
+  "level": "cell",
+  "weighting": "vw",
+  "min_firms": 2,
+  "min_coverage": 0.25,
+  "components": [
+    "foi"
+  ],
+  "nw_lag": 3,
+  "min_cells_per_month": 30,
+  "observations": 325859,
+  "dropped": {
+    "no_lagged_l0": 2438,
+    "no_lagged_signal": 17964,
+    "missing:foi_do": 9005,
+    "missing:foi_up": 10815
+  },
+  "signal_lag": 1,
+  "max_stale": 1.0,
+  "numeraire": "usd",
+  "country_fe": true,
+  "industry_fe": true,
+  "exclusion": {
+    "countries": [
+      "BRA"
+    ],
+    "reaches": [
+      "cell",
+      "country",
+      "industry (this design carries no industry_lag)"
+    ],
+    "leaves": [
+      "foi_up and foi_do, whose sources are every cell in every OTHER country - the excluded cells included. The network signal is built once, upstream, by build_network_signal.py, which has no exclusion flag, so this is not reachable from here at all"
+    ]
+  },
+  "pooled": {
+    "coefs": [
+      {
+        "name": "own_lag",
+        "mean": 0.00304896180315458,
+        "se": 0.006008169346979003,
+        "t": 0.5074693516566146
+      },
+      {
+        "name": "foi_up",
+        "mean": -0.01524911898638714,
+        "se": 0.020357098047315312,
+        "t": -0.749081178021746
+      },
+      {
+        "name": "foi_do",
+        "mean": 0.026510130899555708,
+        "se": 0.014139075426155735,
+        "t": 1.874955051906356
+      }
+    ],
+    "months": 347,
+    "first": "1996-02",
+    "last": "2024-12",
+    "median_cross_section": 1078,
+    "total_obs": 325859,
+    "months_too_thin": 0,
+    "months_rank_deficient": 0
+  },
+  "by_period": {
+    "1996-2004": {
+      "coefs": [
+        {
+          "name": "own_lag",
+          "mean": 0.00642896152232257,
+          "se": 0.012638564034173561,
+          "t": 0.5086781619287781
+        },
+        {
+          "name": "foi_up",
+          "mean": -0.0003405274596383267,
+          "se": 0.038606208625564215,
+          "t": -0.008820536171812443
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.030870935706005347,
+          "se": 0.029489759762040182,
+          "t": 1.046835781475
+        }
+      ],
+      "months": 107,
+      "first": "1996-02",
+      "last": "2004-12",
+      "median_cross_section": 613,
+      "total_obs": 63833,
+      "months_too_thin": 0,
+      "months_rank_deficient": 0
+    },
+    "2005-2014": {
+      "coefs": [
+        {
+          "name": "own_lag",
+          "mean": 0.009181965844903996,
+          "se": 0.010566525868599736,
+          "t": 0.8689673369550724
+        },
+        {
+          "name": "foi_up",
+          "mean": -0.017107550775247036,
+          "se": 0.03411019435619199,
+          "t": -0.5015377689321644
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.04415684155273462,
+          "se": 0.024342404130890387,
+          "t": 1.8139885163068101
+        }
+      ],
+      "months": 120,
+      "first": "2005-01",
+      "last": "2014-12",
+      "median_cross_section": 1054,
+      "total_obs": 122507,
+      "months_too_thin": 0,
+      "months_rank_deficient": 0
+    },
+    "2015-2024": {
+      "coefs": [
+        {
+          "name": "own_lag",
+          "mean": -0.00609787532151963,
+          "se": 0.0077393247460066875,
+          "t": -0.7879079275832163
+        },
+        {
+          "name": "foi_up",
+          "mean": -0.026684181308878282,
+          "se": 0.033197886569114765,
+          "t": -0.803791568277228
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.004975035960625864,
+          "se": 0.018788928267269432,
+          "t": 0.26478551037381115
+        }
+      ],
+      "months": 120,
+      "first": "2015-01",
+      "last": "2024-12",
+      "median_cross_section": 1165,
+      "total_obs": 139519,
+      "months_too_thin": 0,
+      "months_rank_deficient": 0
+    }
+  },
+  "channel_contrasts": {
+    "foi": {
+      "mean_do_minus_up": 0.04175924988594285,
+      "se": 0.025509047737370446,
+      "t": 1.6370368002709117,
+      "months": 347
+    }
+  },
+  "decay": {
+    "1": {
+      "foi_up": {
+        "mean": -0.01524911898638714,
+        "t": -0.749081178021746
+      },
+      "foi_do": {
+        "mean": 0.026510130899555708,
+        "t": 1.874955051906356
+      }
+    },
+    "2": {
+      "foi_up": {
+        "mean": 0.0004531287332382512,
+        "t": 0.027308092660741017
+      },
+      "foi_do": {
+        "mean": 0.0204232591829219,
+        "t": 1.5365728556877671
+      }
+    },
+    "3": {
+      "foi_up": {
+        "mean": 0.01489215342687431,
+        "t": 0.8783228362332118
+      },
+      "foi_do": {
+        "mean": 0.011816924833835854,
+        "t": 0.8113593507248246
+      }
+    }
+  },
+  "placebos": {
+    "perm": {
+      "own_lag": {
+        "mean": 0.0029214463781257367,
+        "t": 0.48579030045640725
+      },
+      "foi_up": {
+        "mean": -0.019212197645462756,
+        "t": -0.9462851385793932
+      },
+      "foi_do": {
+        "mean": 0.02338755299487317,
+        "t": 1.593511281922282
+      },
+      "perm_foi_up": {
+        "mean": -0.00033917245843050487,
+        "t": -0.03120985414933781
+      },
+      "perm_foi_do": {
+        "mean": 0.011458701233954061,
+        "t": 1.0551932043133363
+      }
+    },
+    "capw": {
+      "own_lag": {
+        "mean": 0.002851351715853879,
+        "t": 0.4748440711095899
+      },
+      "foi_up": {
+        "mean": -0.01492560654602051,
+        "t": -0.7267843978354176
+      },
+      "foi_do": {
+        "mean": 0.025797142972993157,
+        "t": 1.8069643301468574
+      },
+      "capw_foi_up": {
+        "mean": 0.0010545069169989548,
+        "t": 0.007157790382904876
+      },
+      "capw_foi_do": {
+        "mean": 0.015080413677711893,
+        "t": 0.3721050278133791
+      }
+    },
+    "flat": {
+      "own_lag": {
+        "mean": 0.002431860538094805,
+        "t": 0.4057153188281309
+      },
+      "foi_up": {
+        "mean": -0.016711712697081858,
+        "t": -0.8170478753572517
+      },
+      "foi_do": {
+        "mean": 0.024594852399745397,
+        "t": 1.6848064417818178
+      },
+      "flat_foi_up": {
+        "mean": 0.3003317420631932,
+        "t": 1.1742564750498556
+      },
+      "flat_foi_do": {
+        "mean": -0.045466599557278393,
+        "t": -0.7804794431588974
+      }
+    },
+    "dispersion": {
+      "foi_up": 0.01740578845980984,
+      "flat_foi_up": 0.002005942120802713,
+      "perm_foi_up": 0.02205612434520237,
+      "capw_foi_up": 0.007981564081377148,
+      "foi_do": 0.020613178425491225,
+      "flat_foi_do": 0.004597256521336357,
+      "perm_foi_do": 0.02252740628657844,
+      "capw_foi_do": 0.011013330942858647
+    }
+  },
+  "signal_correlations": {
+    "capw_foi_do": 0.07448330050273669,
+    "capw_foi_up": 0.03823672919707727,
+    "flat_foi_do": 0.1969025528704989,
+    "flat_foi_up": 0.0865241948354166,
+    "foi_do": 1.0,
+    "foi_up": 1.0,
+    "perm_foi_do": 0.0019916875863232922,
+    "perm_foi_up": -0.009411189321990986
+  },
+  "signal_dispersion": {
+    "foi_up": 0.01740578845980984,
+    "flat_foi_up": 0.002005942120802713,
+    "perm_foi_up": 0.02205612434520237,
+    "capw_foi_up": 0.007981564081377148,
+    "foi_do": 0.020613178425491225,
+    "flat_foi_do": 0.004597256521336357,
+    "perm_foi_do": 0.02252740628657844,
+    "capw_foi_do": 0.011013330942858647
+  },
+  "coverage_sensitivity": {
+    "0.0": {
+      "obs": 341695,
+      "foi_up": {
+        "mean": -0.015348857460049879,
+        "t": -0.8403435155327589
+      },
+      "foi_do": {
+        "mean": 0.023612711231133128,
+        "t": 1.874772565216846
+      },
+      "mean": -0.015348857460049879,
+      "t": -0.8403435155327589
+    },
+    "0.1": {
+      "obs": 336899,
+      "foi_up": {
+        "mean": -0.016290326738403076,
+        "t": -0.866747409127154
+      },
+      "foi_do": {
+        "mean": 0.022653636136056653,
+        "t": 1.756976237128419
+      },
+      "mean": -0.016290326738403076,
+      "t": -0.866747409127154
+    },
+    "0.25": {
+      "obs": 325859,
+      "foi_up": {
+        "mean": -0.01524911898638714,
+        "t": -0.749081178021746
+      },
+      "foi_do": {
+        "mean": 0.026510130899555708,
+        "t": 1.874955051906356
+      },
+      "mean": -0.01524911898638714,
+      "t": -0.749081178021746
+    },
+    "0.5": {
+      "obs": 263568,
+      "foi_up": {
+        "mean": -0.030481327785096917,
+        "t": -1.0938921871025844
+      },
+      "foi_do": {
+        "mean": 0.047677555714734324,
+        "t": 2.7055726754842335
+      },
+      "mean": -0.030481327785096917,
+      "t": -1.0938921871025844
+    },
+    "0.75": {
+      "obs": 57842,
+      "foi_up": {
+        "mean": -0.016466779494290398,
+        "t": -0.1626786578686962
+      },
+      "foi_do": {
+        "mean": 0.09624735046673848,
+        "t": 1.8611462106060275
+      },
+      "mean": -0.016466779494290398,
+      "t": -0.1626786578686962
+    }
+  },
+  "note": "foi_up and foi_do are the coefficients the study is about: the linkage-weighted return of cells in a different country AND a different industry, which is the only part of the network orthogonal to both L0 controls by construction.",
+  "_provenance": {
+    "script": "estimate_l1_given_l0.py",
+    "script_sha256": "2cd3c5df64378298",
+    "written_at": "2026-08-31T16:10:52",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-31T14:31:09",
+        "sha256": "e02dbc01e33615f0"
+      }
+    }
+  },
+  "variant": {
+    "country_fe": true,
+    "exclude_country": [
+      "BRA"
+    ],
+    "industry_fe": true
+  }
+}

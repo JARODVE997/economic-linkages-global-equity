@@ -1,0 +1,530 @@
+{
+  "component": "foi_up",
+  "weighting": "vw",
+  "min_firms": 2,
+  "min_coverage": 0.25,
+  "min_cells_per_month": 30,
+  "nw_lag": 3,
+  "quintiles": 5,
+  "conditioning_variable": "cross-sectional standard deviation of cell returns in month t-1, i.e. observable at the formation date of the month-t position. The quintile BOUNDARIES are full-sample order statistics and the standardisation uses the full-sample standard deviation, so the quintile table describes the sample rather than a rule runnable in real time; the slope's t-statistic is invariant to the standardisation.",
+  "crisis_windows": [
+    {
+      "name": "asia_1997",
+      "from": "1997-07",
+      "to": "1998-12"
+    },
+    {
+      "name": "dotcom_bust",
+      "from": "2000-03",
+      "to": "2002-09"
+    },
+    {
+      "name": "gfc",
+      "from": "2007-08",
+      "to": "2009-06"
+    },
+    {
+      "name": "euro_sovereign",
+      "from": "2010-05",
+      "to": "2012-07"
+    },
+    {
+      "name": "covid",
+      "from": "2020-02",
+      "to": "2020-06"
+    }
+  ],
+  "crisis_windows_are_hindsight": true,
+  "structural_break": {
+    "month": "2016-02",
+    "mean_before": 0.08671891537819369,
+    "mean_after": 0.01161526402680705,
+    "source": "results/break_test.json, tests['foi_do, all cells'] - not typed here",
+    "why": "99 of the 104 named crisis months precede it, so a full-sample crisis contrast is substantially a contrast between the two eras the break test already found."
+  },
+  "specs": {
+    "fe": {
+      "pooled": {
+        "mean": 0.02852554447438525,
+        "se": 0.020832837317781308,
+        "t": 1.3692587351046053,
+        "months": 347
+      },
+      "months_with_dispersion": 347,
+      "dispersion_sd": 0.024510382468226146,
+      "dispersion_slope": {
+        "intercept": {
+          "coef": 0.02852554447438525,
+          "se": 0.02039459223136142,
+          "t": 1.3986817755797345,
+          "ci95": [
+            -0.011447856299083129,
+            0.06849894524785363
+          ]
+        },
+        "slope_per_sd": {
+          "coef": 0.034709024940467625,
+          "se": 0.02582937379627768,
+          "t": 1.3437811235466193,
+          "ci95": [
+            -0.015916547700236622,
+            0.08533459758117187
+          ]
+        },
+        "_n": 347
+      },
+      "dispersion_slope_given_regime": {
+        "intercept": {
+          "coef": 0.03255943671469691,
+          "se": 0.022221482677900993,
+          "t": 1.4652234140558449,
+          "ci95": [
+            -0.010994669333989036,
+            0.07611354276338286
+          ]
+        },
+        "slope_per_sd": {
+          "coef": 0.0339232957405836,
+          "se": 0.02605945548373919,
+          "t": 1.301765332807946,
+          "ci95": [
+            -0.01715323700754521,
+            0.0849998284887124
+          ]
+        },
+        "post_break": {
+          "coef": -0.013081874835403363,
+          "se": 0.04815223167552799,
+          "t": -0.2716774359193793,
+          "ci95": [
+            -0.10746024891943823,
+            0.0812964992486315
+          ]
+        },
+        "_n": 347
+      },
+      "dispersion_quintiles": [
+        {
+          "quintile": 1,
+          "mean_lagged_dispersion": 0.06965586810832451,
+          "contiguity": {
+            "pairs_within_lag": 93,
+            "adjacent_pairs": 31,
+            "n": 70
+          },
+          "mean": 0.0416911744163472,
+          "se": 0.03792694724998157,
+          "t": 1.099249410756819,
+          "months": 70
+        },
+        {
+          "quintile": 2,
+          "mean_lagged_dispersion": 0.07950916731412327,
+          "contiguity": {
+            "pairs_within_lag": 62,
+            "adjacent_pairs": 24,
+            "n": 70
+          },
+          "mean": -0.023620868504525164,
+          "se": 0.03622518495845835,
+          "t": -0.6520565328130876,
+          "months": 70
+        },
+        {
+          "quintile": 3,
+          "mean_lagged_dispersion": 0.08742045143522774,
+          "contiguity": {
+            "pairs_within_lag": 56,
+            "adjacent_pairs": 17,
+            "n": 69
+          },
+          "mean": 0.0198187401261298,
+          "se": 0.045402621861768216,
+          "t": 0.43651091750757215,
+          "months": 69
+        },
+        {
+          "quintile": 4,
+          "mean_lagged_dispersion": 0.09735612870471703,
+          "contiguity": {
+            "pairs_within_lag": 57,
+            "adjacent_pairs": 19,
+            "n": 69
+          },
+          "mean": 0.04238128284417112,
+          "se": 0.027791074037389785,
+          "t": 1.524996219547033,
+          "months": 69
+        },
+        {
+          "quintile": 5,
+          "mean_lagged_dispersion": 0.12936528042440945,
+          "contiguity": {
+            "pairs_within_lag": 115,
+            "adjacent_pairs": 38,
+            "n": 69
+          },
+          "mean": 0.06292233237439673,
+          "se": 0.06177143537518606,
+          "t": 1.0186315404882593,
+          "months": 69
+        }
+      ],
+      "dispersion_span_in_sd": 2.436086519395966,
+      "quintile_contrast": {
+        "intercept": {
+          "coef": 0.041691174416347176,
+          "se": 0.03792694724998155,
+          "t": 1.099249410756819,
+          "ci95": [
+            -0.03264564219361667,
+            0.11602799102631102
+          ]
+        },
+        "q5_minus_q1": {
+          "coef": 0.02123115795804955,
+          "se": 0.072739741275825,
+          "t": 0.29187838155132,
+          "ci95": [
+            -0.12133873494256744,
+            0.16380105085866656
+          ]
+        },
+        "_n": 139
+      },
+      "excluding_crises": {
+        "mean": 0.016985745995183973,
+        "se": 0.025233610796836087,
+        "t": 0.6731397314455579,
+        "months": 243
+      },
+      "crisis_months_only": {
+        "mean": 0.05548872745944207,
+        "se": 0.03613029290087308,
+        "t": 1.5357951182870482,
+        "months": 104
+      },
+      "per_crisis_months": {
+        "asia_1997": 18,
+        "dotcom_bust": 31,
+        "gfc": 23,
+        "euro_sovereign": 27,
+        "covid": 5
+      },
+      "gap_correction": {
+        "excluding_crises_t_calendar_distance": 0.6731397314455579,
+        "excluding_crises_t_array_distance": 0.6946024038316522,
+        "max_abs_quintile_t_shift": 0.2843433041601753,
+        "splice_points": 5,
+        "note": "the array-distance figure is what an ordinary Newey-West returns on the same months in calendar order; the calendar-distance one is what this module reports. On the ungapped pooled series the two are identical, which `main` asserts."
+      },
+      "crisis_contrast": {
+        "intercept": {
+          "coef": 0.016985745995183963,
+          "se": 0.02523361079683608,
+          "t": 0.6731397314455576,
+          "ci95": [
+            -0.03247213116661475,
+            0.06644362315698268
+          ]
+        },
+        "crisis_minus_calm": {
+          "coef": 0.0385029814642581,
+          "se": 0.0440259198673031,
+          "t": 0.8745525722190136,
+          "ci95": [
+            -0.047787821475655974,
+            0.12479378440417219
+          ]
+        },
+        "_n": 347
+      },
+      "crisis_contrast_given_regime": {
+        "intercept": {
+          "coef": 0.021140349689690686,
+          "se": 0.029474105147443138,
+          "t": 0.717251620835878,
+          "ci95": [
+            -0.03662889639929787,
+            0.07890959577867923
+          ]
+        },
+        "crisis_minus_calm": {
+          "coef": 0.03482423028566636,
+          "se": 0.04504182806061136,
+          "t": 0.7731531286608638,
+          "ci95": [
+            -0.05345775271313191,
+            0.12310621328446464
+          ]
+        },
+        "post_break": {
+          "coef": -0.009897732331030716,
+          "se": 0.048888704905576286,
+          "t": -0.20245437775754563,
+          "ci95": [
+            -0.10571959394596023,
+            0.08592412928389881
+          ]
+        },
+        "_n": 347
+      },
+      "crisis_months_before_break": 99
+    },
+    "fe_industry_fe": {
+      "pooled": {
+        "mean": -0.01592113420243204,
+        "se": 0.020134942134604157,
+        "t": -0.7907216269109503,
+        "months": 347
+      },
+      "months_with_dispersion": 347,
+      "dispersion_sd": 0.024510382468226146,
+      "dispersion_slope": {
+        "intercept": {
+          "coef": -0.01592113420243204,
+          "se": 0.02012722916140995,
+          "t": -0.7910246400412492,
+          "ci95": [
+            -0.05537050335879554,
+            0.023528234953931464
+          ]
+        },
+        "slope_per_sd": {
+          "coef": 0.007793309657441136,
+          "se": 0.026736588599476526,
+          "t": 0.2914848178347525,
+          "ci95": [
+            -0.044610403997532855,
+            0.060197023312415124
+          ]
+        },
+        "_n": 347
+      },
+      "dispersion_slope_given_regime": {
+        "intercept": {
+          "coef": -0.0021993107628427914,
+          "se": 0.023688039975507273,
+          "t": -0.09284477589183458,
+          "ci95": [
+            -0.04862786911483705,
+            0.04422924758915146
+          ]
+        },
+        "slope_per_sd": {
+          "coef": 0.00512054679967449,
+          "se": 0.02721180703181427,
+          "t": 0.1881737142148583,
+          "ci95": [
+            -0.04821459498268148,
+            0.05845568858203046
+          ]
+        },
+        "post_break": {
+          "coef": -0.04449974517324732,
+          "se": 0.045172201664354115,
+          "t": -0.9851134886870604,
+          "ci95": [
+            -0.1330372604353814,
+            0.04403777008888674
+          ]
+        },
+        "_n": 347
+      },
+      "dispersion_quintiles": [
+        {
+          "quintile": 1,
+          "mean_lagged_dispersion": 0.06965586810832451,
+          "contiguity": {
+            "pairs_within_lag": 93,
+            "adjacent_pairs": 31,
+            "n": 70
+          },
+          "mean": -0.005614224325267782,
+          "se": 0.04455442639173987,
+          "t": -0.1260082281366465,
+          "months": 70
+        },
+        {
+          "quintile": 2,
+          "mean_lagged_dispersion": 0.07950916731412327,
+          "contiguity": {
+            "pairs_within_lag": 62,
+            "adjacent_pairs": 24,
+            "n": 70
+          },
+          "mean": -0.016385756536245636,
+          "se": 0.04212622689534178,
+          "t": -0.38896805491159553,
+          "months": 70
+        },
+        {
+          "quintile": 3,
+          "mean_lagged_dispersion": 0.08742045143522774,
+          "contiguity": {
+            "pairs_within_lag": 56,
+            "adjacent_pairs": 17,
+            "n": 69
+          },
+          "mean": -0.01543376319466732,
+          "se": 0.04155942823215477,
+          "t": -0.37136610995832053,
+          "months": 69
+        },
+        {
+          "quintile": 4,
+          "mean_lagged_dispersion": 0.09735612870471703,
+          "contiguity": {
+            "pairs_within_lag": 57,
+            "adjacent_pairs": 19,
+            "n": 69
+          },
+          "mean": -0.005741437329604202,
+          "se": 0.03312640605433303,
+          "t": -0.1733190530897693,
+          "months": 69
+        },
+        {
+          "quintile": 5,
+          "mean_lagged_dispersion": 0.12936528042440945,
+          "contiguity": {
+            "pairs_within_lag": 115,
+            "adjacent_pairs": 38,
+            "n": 69
+          },
+          "mean": -0.0365731314748296,
+          "se": 0.05083066181105141,
+          "t": -0.7195092523245096,
+          "months": 69
+        }
+      ],
+      "dispersion_span_in_sd": 2.436086519395966,
+      "quintile_contrast": {
+        "intercept": {
+          "coef": -0.0056142243252678015,
+          "se": 0.044554426391739836,
+          "t": -0.12600822813664705,
+          "ci95": [
+            -0.09294090005307788,
+            0.08171245140254228
+          ]
+        },
+        "q5_minus_q1": {
+          "coef": -0.030958907149561773,
+          "se": 0.06741287802233323,
+          "t": -0.45924321966057274,
+          "ci95": [
+            -0.16308814807333488,
+            0.10117033377421135
+          ]
+        },
+        "_n": 139
+      },
+      "excluding_crises": {
+        "mean": -0.01943775730275113,
+        "se": 0.02508226814466192,
+        "t": -0.7749601108896497,
+        "months": 243
+      },
+      "crisis_months_only": {
+        "mean": -0.0077044090738018385,
+        "se": 0.03340677691587749,
+        "t": -0.23062413633025777,
+        "months": 104
+      },
+      "per_crisis_months": {
+        "asia_1997": 18,
+        "dotcom_bust": 31,
+        "gfc": 23,
+        "euro_sovereign": 27,
+        "covid": 5
+      },
+      "gap_correction": {
+        "excluding_crises_t_calendar_distance": -0.7749601108896497,
+        "excluding_crises_t_array_distance": -0.7877832834572003,
+        "max_abs_quintile_t_shift": 0.027909876479643964,
+        "splice_points": 5,
+        "note": "the array-distance figure is what an ordinary Newey-West returns on the same months in calendar order; the calendar-distance one is what this module reports. On the ungapped pooled series the two are identical, which `main` asserts."
+      },
+      "crisis_contrast": {
+        "intercept": {
+          "coef": -0.01943775730275114,
+          "se": 0.025082268144661923,
+          "t": -0.77496011088965,
+          "ci95": [
+            -0.0685990028662885,
+            0.02972348826078623
+          ]
+        },
+        "crisis_minus_calm": {
+          "coef": 0.011733348228949309,
+          "se": 0.04194811607335279,
+          "t": 0.27971096981880494,
+          "ci95": [
+            -0.07048495927482215,
+            0.09395165573272077
+          ]
+        },
+        "_n": 347
+      },
+      "crisis_contrast_given_regime": {
+        "intercept": {
+          "coef": 0.0007957004076192063,
+          "se": 0.0315912065851784,
+          "t": 0.025187401610438136,
+          "ci95": [
+            -0.061123064499330464,
+            0.06271446531456888
+          ]
+        },
+        "crisis_minus_calm": {
+          "coef": -0.006182646140725334,
+          "se": 0.04519186264063645,
+          "t": -0.1368088363582055,
+          "ci95": [
+            -0.09475869691637279,
+            0.08239340463492212
+          ]
+        },
+        "post_break": {
+          "coef": -0.04820323748647055,
+          "se": 0.04753384767934622,
+          "t": -1.0140823821298854,
+          "ci95": [
+            -0.14136957893798915,
+            0.04496310396504805
+          ]
+        },
+        "_n": 347
+      },
+      "crisis_months_before_break": 99
+    }
+  },
+  "verdict": "fe: pooled 0.0285 (t 1.37); excluding named windows 0.0170 (t 0.67); slope on lagged dispersion +0.0347 (t 1.34, 95% CI [-0.0159, +0.0853] - wide enough that no stress effect is ruled out); crisis minus calm +0.0385 (t 0.87), and +0.0348 (t 0.77) once the post-2016-02 era is held constant  |  fe_industry_fe: pooled -0.0159 (t -0.79); excluding named windows -0.0194 (t -0.77); slope on lagged dispersion +0.0078 (t 0.29, 95% CI [-0.0446, +0.0602] - wide enough that no stress effect is ruled out); crisis minus calm +0.0117 (t 0.28), and -0.0062 (t -0.14) once the post-2016-02 era is held constant",
+  "_provenance": {
+    "script": "crisis_conditioning.py",
+    "script_sha256": "9c45dbee89dbfa76",
+    "written_at": "2026-08-29T11:30:52",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-29T07:35:40",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-29T07:35:40",
+        "sha256": "e02dbc01e33615f0"
+      },
+      "break_test.json": {
+        "bytes": 114447,
+        "mtime": "2026-08-28T23:41:59",
+        "sha256": "14dde47da0943ee5"
+      }
+    }
+  },
+  "variant": {
+    "component": "foi_up"
+  }
+}

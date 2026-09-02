@@ -1,0 +1,123 @@
+{
+  "tnic_edition": "TNIC-3",
+  "params": {
+    "tnic_lag": 1,
+    "weighting": "vw",
+    "min_firms": 2,
+    "min_coverage": 0.25,
+    "nw_lag": 3,
+    "min_cells_per_month": 30,
+    "min_density": 0.1
+  },
+  "coverage": {
+    "tnic_pairs": 27161830,
+    "tnic_gvkeys": 16214,
+    "study_firms_with_cell": 56941,
+    "study_firms_in_tnic": 13230,
+    "covered_firms_by_country": {
+      "USA": 12875,
+      "CAN": 161,
+      "IRL": 40,
+      "GBR": 38,
+      "ISR": 26,
+      "CHN": 24,
+      "CHE": 16,
+      "NLD": 14,
+      "LUX": 8,
+      "SGP": 6,
+      "GRC": 5,
+      "FRA": 3
+    },
+    "density_usa_mean": 0.6033656475390038,
+    "density_non_usa_mean": 0.012007780781223778,
+    "n_cells_usa": 48,
+    "n_cells_non_usa": 2126,
+    "non_usa_cells_with_any_coverage": 140,
+    "pair_weight_shares": {
+      "same_country__cross_industry": 0.6672657551687852,
+      "cross_country__same_industry": 0.2977252063873161,
+      "cross_country__cross_industry": 0.03500903844390213
+    },
+    "cross_country_cross_industry_share": 0.03500903844390213,
+    "decisive_share_threshold": 0.05,
+    "can_test_foi_do": false,
+    "why": "foi_do is the linkage-weighted return of cells in a DIFFERENT country and a DIFFERENT industry. TNIC is built from 10-K filings, so it sees US registrants. The share of TNIC pair weight falling on cross-country, cross-industry cell pairs is the share of foi_do's construction TNIC can speak to at all."
+  },
+  "signal": {
+    "tnic_lag_cell_months": 24612,
+    "tnic_lag_skipped_thin": 5748,
+    "rows_base": 332192,
+    "rows_with_tnic": 17600,
+    "rows_common": 17600
+  },
+  "race": {
+    "without_tnic": {
+      "foi_up": {
+        "mean": 0.0808008526653653,
+        "se": 0.047713207556391884,
+        "t": 1.6934693097266071
+      },
+      "foi_do": {
+        "mean": 0.10193306714738734,
+        "se": 0.04171484593512253,
+        "t": 2.4435681077647957
+      }
+    },
+    "with_tnic": {
+      "foi_up": {
+        "mean": 0.05282380627394465,
+        "se": 0.045208249588661445,
+        "t": 1.168455022138111
+      },
+      "foi_do": {
+        "mean": 0.10153432022571698,
+        "se": 0.041599145719035724,
+        "t": 2.440778974440694
+      },
+      "tnic_lag": {
+        "mean": 0.04355538896214925,
+        "se": 0.026824707043454563,
+        "t": 1.6237041803137642
+      }
+    },
+    "foi_do_change": -0.003911850519457083,
+    "foi_do_difference": -0.0003987469216703565,
+    "months": 335,
+    "months_without_tnic": 335,
+    "usable_months": 335,
+    "median_cross_section": 49,
+    "observations": 16321
+  },
+  "verdict": "On the 17,600 cell-months that carry both, adding a similarity-weighted rival return moves foi_do -0.4% to 0.1015 (t 2.44); tnic_lag itself is 0.0436 (t 1.62). This is a test on cells where TNIC has coverage, and 3.50% of TNIC pair weight is cross-country AND cross-industry - so it does NOT test the objection against the foreign channel, which no database in this repository can.",
+  "_provenance": {
+    "script": "tnic_horse_race.py",
+    "script_sha256": "3e3429027c7e3b00",
+    "written_at": "2026-08-31T18:42:38",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-31T14:31:09",
+        "sha256": "e02dbc01e33615f0"
+      },
+      "data/raw/tnic/tnic3_data.zip": {
+        "bytes": 151403342,
+        "mtime": "2026-08-31T14:36:39",
+        "sha256": "58d9d6b0a9dff3dd"
+      },
+      "firm_cell_year.csv.gz": {
+        "bytes": 7589571,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "d1f2115423a83c1e"
+      }
+    }
+  },
+  "variant": {
+    "min_density": 0.1
+  }
+}

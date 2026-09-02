@@ -1,0 +1,361 @@
+{
+  "edition": "2025",
+  "icio_lag": 1,
+  "directions": [
+    "upstream",
+    "downstream"
+  ],
+  "weighting": "vw",
+  "window": [
+    1996,
+    2024
+  ],
+  "reference_years_available": [
+    1995,
+    2022
+  ],
+  "calendar_years_reusing_last_table": [
+    2024
+  ],
+  "calendar_years_served_a_later_table": [],
+  "min_firms_source": 2,
+  "counts": {
+    "target_has_no_return": 138992,
+    "rows": 1085614,
+    "rows_upstream": 542868,
+    "no_source_return": 5714,
+    "rows_downstream": 542746,
+    "cells_with_returns": 1568
+  },
+  "component_shares": {
+    "1995_downstream": {
+      "dom": 0.755559,
+      "fsi": 0.043397,
+      "foi": 0.201044
+    },
+    "1995_upstream": {
+      "dom": 0.729552,
+      "fsi": 0.061466,
+      "foi": 0.208981
+    },
+    "1996_downstream": {
+      "dom": 0.752141,
+      "fsi": 0.044778,
+      "foi": 0.203081
+    },
+    "1996_upstream": {
+      "dom": 0.722609,
+      "fsi": 0.063257,
+      "foi": 0.214135
+    },
+    "1997_downstream": {
+      "dom": 0.747108,
+      "fsi": 0.046477,
+      "foi": 0.206414
+    },
+    "1997_upstream": {
+      "dom": 0.714308,
+      "fsi": 0.065929,
+      "foi": 0.219762
+    },
+    "1998_downstream": {
+      "dom": 0.743536,
+      "fsi": 0.048061,
+      "foi": 0.208403
+    },
+    "1998_upstream": {
+      "dom": 0.71138,
+      "fsi": 0.067718,
+      "foi": 0.220902
+    },
+    "1999_downstream": {
+      "dom": 0.739117,
+      "fsi": 0.048311,
+      "foi": 0.212572
+    },
+    "1999_upstream": {
+      "dom": 0.709235,
+      "fsi": 0.066907,
+      "foi": 0.223857
+    },
+    "2000_downstream": {
+      "dom": 0.735164,
+      "fsi": 0.049395,
+      "foi": 0.215441
+    },
+    "2000_upstream": {
+      "dom": 0.704801,
+      "fsi": 0.068683,
+      "foi": 0.226516
+    },
+    "2001_downstream": {
+      "dom": 0.733134,
+      "fsi": 0.049514,
+      "foi": 0.217352
+    },
+    "2001_upstream": {
+      "dom": 0.701864,
+      "fsi": 0.067163,
+      "foi": 0.230973
+    },
+    "2002_downstream": {
+      "dom": 0.732787,
+      "fsi": 0.049281,
+      "foi": 0.217932
+    },
+    "2002_upstream": {
+      "dom": 0.705019,
+      "fsi": 0.067179,
+      "foi": 0.227801
+    },
+    "2003_downstream": {
+      "dom": 0.732694,
+      "fsi": 0.050476,
+      "foi": 0.21683
+    },
+    "2003_upstream": {
+      "dom": 0.706158,
+      "fsi": 0.065816,
+      "foi": 0.228026
+    },
+    "2004_downstream": {
+      "dom": 0.724883,
+      "fsi": 0.051926,
+      "foi": 0.223192
+    },
+    "2004_upstream": {
+      "dom": 0.695762,
+      "fsi": 0.067016,
+      "foi": 0.237222
+    },
+    "2005_downstream": {
+      "dom": 0.718986,
+      "fsi": 0.052417,
+      "foi": 0.228597
+    },
+    "2005_upstream": {
+      "dom": 0.688529,
+      "fsi": 0.069172,
+      "foi": 0.242299
+    },
+    "2006_downstream": {
+      "dom": 0.713663,
+      "fsi": 0.055597,
+      "foi": 0.23074
+    },
+    "2006_upstream": {
+      "dom": 0.680848,
+      "fsi": 0.071643,
+      "foi": 0.247509
+    },
+    "2007_downstream": {
+      "dom": 0.711248,
+      "fsi": 0.055979,
+      "foi": 0.232774
+    },
+    "2007_upstream": {
+      "dom": 0.673243,
+      "fsi": 0.07448,
+      "foi": 0.252277
+    },
+    "2008_downstream": {
+      "dom": 0.705866,
+      "fsi": 0.056354,
+      "foi": 0.23778
+    },
+    "2008_upstream": {
+      "dom": 0.667368,
+      "fsi": 0.074511,
+      "foi": 0.258121
+    },
+    "2009_downstream": {
+      "dom": 0.724256,
+      "fsi": 0.051485,
+      "foi": 0.22426
+    },
+    "2009_upstream": {
+      "dom": 0.693356,
+      "fsi": 0.068068,
+      "foi": 0.238576
+    },
+    "2010_downstream": {
+      "dom": 0.717724,
+      "fsi": 0.052911,
+      "foi": 0.229366
+    },
+    "2010_upstream": {
+      "dom": 0.687371,
+      "fsi": 0.06924,
+      "foi": 0.243389
+    },
+    "2011_downstream": {
+      "dom": 0.707064,
+      "fsi": 0.055644,
+      "foi": 0.237292
+    },
+    "2011_upstream": {
+      "dom": 0.679021,
+      "fsi": 0.07052,
+      "foi": 0.250459
+    },
+    "2012_downstream": {
+      "dom": 0.705205,
+      "fsi": 0.055308,
+      "foi": 0.239486
+    },
+    "2012_upstream": {
+      "dom": 0.67868,
+      "fsi": 0.069333,
+      "foi": 0.251988
+    },
+    "2013_downstream": {
+      "dom": 0.704884,
+      "fsi": 0.056382,
+      "foi": 0.238734
+    },
+    "2013_upstream": {
+      "dom": 0.681073,
+      "fsi": 0.070047,
+      "foi": 0.248881
+    },
+    "2014_downstream": {
+      "dom": 0.705137,
+      "fsi": 0.05732,
+      "foi": 0.237543
+    },
+    "2014_upstream": {
+      "dom": 0.680674,
+      "fsi": 0.071607,
+      "foi": 0.247718
+    },
+    "2015_downstream": {
+      "dom": 0.700309,
+      "fsi": 0.058921,
+      "foi": 0.24077
+    },
+    "2015_upstream": {
+      "dom": 0.681875,
+      "fsi": 0.073347,
+      "foi": 0.244778
+    },
+    "2016_downstream": {
+      "dom": 0.706578,
+      "fsi": 0.057999,
+      "foi": 0.235423
+    },
+    "2016_upstream": {
+      "dom": 0.68787,
+      "fsi": 0.071828,
+      "foi": 0.240301
+    },
+    "2017_downstream": {
+      "dom": 0.700851,
+      "fsi": 0.059305,
+      "foi": 0.239844
+    },
+    "2017_upstream": {
+      "dom": 0.678088,
+      "fsi": 0.074451,
+      "foi": 0.247461
+    },
+    "2018_downstream": {
+      "dom": 0.69605,
+      "fsi": 0.060284,
+      "foi": 0.243667
+    },
+    "2018_upstream": {
+      "dom": 0.672421,
+      "fsi": 0.073101,
+      "foi": 0.254478
+    },
+    "2019_downstream": {
+      "dom": 0.693409,
+      "fsi": 0.061889,
+      "foi": 0.244702
+    },
+    "2019_upstream": {
+      "dom": 0.67344,
+      "fsi": 0.074912,
+      "foi": 0.251649
+    },
+    "2020_downstream": {
+      "dom": 0.693744,
+      "fsi": 0.062615,
+      "foi": 0.243641
+    },
+    "2020_upstream": {
+      "dom": 0.678951,
+      "fsi": 0.07501,
+      "foi": 0.246038
+    },
+    "2021_downstream": {
+      "dom": 0.681355,
+      "fsi": 0.068679,
+      "foi": 0.249966
+    },
+    "2021_upstream": {
+      "dom": 0.65632,
+      "fsi": 0.083248,
+      "foi": 0.260432
+    },
+    "2022_downstream": {
+      "dom": 0.661677,
+      "fsi": 0.071356,
+      "foi": 0.266968
+    },
+    "2022_upstream": {
+      "dom": 0.635395,
+      "fsi": 0.086008,
+      "foi": 0.278598
+    }
+  },
+  "max_disagreement_with_edge_summary": 3.117842650723901e-10,
+  "year_directions_cross_checked": 56,
+  "note": "`foi` - different country AND different industry - is the only component orthogonal to both L0 controls by construction, and it is the smallest. Computed from the full requirement matrix, not the top-50 edge list, which holds only 64% of foi weight (DEF-067). w_cov_* records how much of each component's weight actually had a return.",
+  "_provenance": {
+    "script": "build_network_signal.py",
+    "script_sha256": "858f7ebabd502689",
+    "written_at": "2026-08-31T18:53:08",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month__numeraire=local.csv.gz": {
+        "bytes": 10278720,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "1ca3ac6e186fb0a2"
+      },
+      "data/raw/icio/2025/1995-2000_SML.zip": {
+        "bytes": 110135258,
+        "mtime": "2026-08-31T14:35:43",
+        "sha256": "3bfd5cb014bf3436"
+      },
+      "data/raw/icio/2025/2001-2005_SML.zip": {
+        "bytes": 99391392,
+        "mtime": "2026-08-31T14:35:44",
+        "sha256": "75015a66e7944e73"
+      },
+      "data/raw/icio/2025/2006-2010_SML.zip": {
+        "bytes": 111587430,
+        "mtime": "2026-08-31T14:35:45",
+        "sha256": "e57685c00ad30b43"
+      },
+      "data/raw/icio/2025/2011-2015_SML.zip": {
+        "bytes": 116134326,
+        "mtime": "2026-08-31T14:35:45",
+        "sha256": "d9025195bdb9a032"
+      },
+      "data/raw/icio/2025/2016-2022_SML.zip": {
+        "bytes": 166241019,
+        "mtime": "2026-08-31T14:35:46",
+        "sha256": "46db55c45747e26d"
+      },
+      "l1_edge_summary_2025.json": {
+        "bytes": 38160,
+        "mtime": "2026-08-31T01:57:36",
+        "sha256": "9c6452cc1742ac52"
+      }
+    }
+  },
+  "variant": {
+    "numeraire": "local"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "level": "cell",
+  "weighting": "vw",
+  "min_firms": 2,
+  "min_coverage": 0.25,
+  "components": [
+    "foi"
+  ],
+  "nw_lag": 3,
+  "min_cells_per_month": 30,
+  "observations": 325859,
+  "dropped": {
+    "no_lagged_l0": 2438,
+    "no_lagged_signal": 17964,
+    "missing:foi_do": 9005,
+    "missing:foi_up": 10815
+  },
+  "signal_lag": 1,
+  "max_stale": 1.0,
+  "numeraire": "usd",
+  "country_fe": true,
+  "industry_fe": false,
+  "exclusion": {
+    "countries": [
+      "BRA"
+    ],
+    "reaches": [
+      "cell",
+      "country"
+    ],
+    "leaves": [
+      "foi_up and foi_do, whose sources are every cell in every OTHER country - the excluded cells included. The network signal is built once, upstream, by build_network_signal.py, which has no exclusion flag, so this is not reachable from here at all",
+      "industry_lag, which is pooled across countries by value weight in build_cell_returns.py and cannot be filtered here - the channel panel_forensics.py names for the Brazilian capitalisation defect"
+    ]
+  },
+  "pooled": {
+    "coefs": [
+      {
+        "name": "own_lag",
+        "mean": 0.010940692899264425,
+        "se": 0.006284574997176388,
+        "t": 1.7408803147675056
+      },
+      {
+        "name": "industry_lag",
+        "mean": 0.04293606311433911,
+        "se": 0.00760343414706584,
+        "t": 5.646930358554905
+      },
+      {
+        "name": "foi_up",
+        "mean": 0.026502607615686853,
+        "se": 0.020845839875156025,
+        "t": 1.2713619491662955
+      },
+      {
+        "name": "foi_do",
+        "mean": 0.06462838041310578,
+        "se": 0.012126368781482079,
+        "t": 5.329574052852361
+      }
+    ],
+    "months": 347,
+    "first": "1996-02",
+    "last": "2024-12",
+    "median_cross_section": 1070,
+    "total_obs": 324334,
+    "months_too_thin": 0,
+    "months_rank_deficient": 0
+  },
+  "by_period": {
+    "1996-2004": {
+      "coefs": [
+        {
+          "name": "own_lag",
+          "mean": 0.020278950657088162,
+          "se": 0.013521439853427459,
+          "t": 1.4997626641032455
+        },
+        {
+          "name": "industry_lag",
+          "mean": 0.016097179379649437,
+          "se": 0.01219135728498557,
+          "t": 1.320376312773159
+        },
+        {
+          "name": "foi_up",
+          "mean": 0.06515507083154987,
+          "se": 0.04180977663142929,
+          "t": 1.558369263866658
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.10838319799497786,
+          "se": 0.021564201775645903,
+          "t": 5.026070481189026
+        }
+      ],
+      "months": 107,
+      "first": "1996-02",
+      "last": "2004-12",
+      "median_cross_section": 608,
+      "total_obs": 63326,
+      "months_too_thin": 0,
+      "months_rank_deficient": 0
+    },
+    "2005-2014": {
+      "coefs": [
+        {
+          "name": "own_lag",
+          "mean": 0.01657417473604887,
+          "se": 0.010787755620398713,
+          "t": 1.5363876712880427
+        },
+        {
+          "name": "industry_lag",
+          "mean": 0.06364123899553635,
+          "se": 0.01278567552412685,
+          "t": 4.977542162355359
+        },
+        {
+          "name": "foi_up",
+          "mean": 0.006474622919023645,
+          "se": 0.02948088636802701,
+          "t": 0.2196210398221129
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.07444659663329063,
+          "se": 0.02097610954103477,
+          "t": 3.5491136470113096
+        }
+      ],
+      "months": 120,
+      "first": "2005-01",
+      "last": "2014-12",
+      "median_cross_section": 1047,
+      "total_obs": 121914,
+      "months_too_thin": 0,
+      "months_rank_deficient": 0
+    },
+    "2015-2024": {
+      "coefs": [
+        {
+          "name": "own_lag",
+          "mean": -0.0030194021049128597,
+          "se": 0.007699333690963388,
+          "t": -0.392164078880838
+        },
+        {
+          "name": "industry_lag",
+          "mean": 0.046162225229906824,
+          "se": 0.013251635022444856,
+          "t": 3.483511668689932
+        },
+        {
+          "name": "foi_up",
+          "mean": 0.01206547927820553,
+          "se": 0.03629147288798776,
+          "t": 0.33246044643724354
+        },
+        {
+          "name": "foi_do",
+          "mean": 0.015795451849085006,
+          "se": 0.016827324950521486,
+          "t": 0.938678720208318
+        }
+      ],
+      "months": 120,
+      "first": "2015-01",
+      "last": "2024-12",
+      "median_cross_section": 1162,
+      "total_obs": 139094,
+      "months_too_thin": 0,
+      "months_rank_deficient": 0
+    }
+  },
+  "channel_contrasts": {
+    "foi": {
+      "mean_do_minus_up": 0.038125772797418946,
+      "se": 0.022688063748264205,
+      "t": 1.6804330779587056,
+      "months": 347
+    }
+  },
+  "decay": {
+    "1": {
+      "foi_up": {
+        "mean": 0.026502607615686853,
+        "t": 1.2713619491662955
+      },
+      "foi_do": {
+        "mean": 0.06462838041310578,
+        "t": 5.329574052852361
+      }
+    },
+    "2": {
+      "foi_up": {
+        "mean": 0.037330769769382904,
+        "t": 2.142074055167228
+      },
+      "foi_do": {
+        "mean": 0.03086147793727091,
+        "t": 2.2792723074421417
+      }
+    },
+    "3": {
+      "foi_up": {
+        "mean": 0.036561448429839105,
+        "t": 2.0947357817456145
+      },
+      "foi_do": {
+        "mean": 0.036817231149804557,
+        "t": 2.8228317260254774
+      }
+    }
+  },
+  "placebos": {
+    "perm": {
+      "own_lag": {
+        "mean": 0.010683515320668273,
+        "t": 1.7101969668184436
+      },
+      "industry_lag": {
+        "mean": 0.042933214888333626,
+        "t": 5.640044710593617
+      },
+      "foi_up": {
+        "mean": 0.023756509191379137,
+        "t": 1.1588301838500221
+      },
+      "foi_do": {
+        "mean": 0.06060451570054009,
+        "t": 4.863516122485143
+      },
+      "perm_foi_up": {
+        "mean": 0.0005899103700200032,
+        "t": 0.06071090476091235
+      },
+      "perm_foi_do": {
+        "mean": 0.009368569271605742,
+        "t": 0.9515150169487373
+      }
+    },
+    "capw": {
+      "own_lag": {
+        "mean": 0.010318011670228099,
+        "t": 1.648792421635781
+      },
+      "industry_lag": {
+        "mean": 0.04793002886648702,
+        "t": 5.7671090402439384
+      },
+      "foi_up": {
+        "mean": 0.025259186166586938,
+        "t": 1.1814611997646198
+      },
+      "foi_do": {
+        "mean": 0.0609640469712941,
+        "t": 4.935555844244376
+      },
+      "capw_foi_up": {
+        "mean": 0.15607547264919752,
+        "t": 1.22290086185721
+      },
+      "capw_foi_do": {
+        "mean": 0.028995652037791267,
+        "t": 0.7206744193085313
+      }
+    },
+    "flat": {
+      "own_lag": {
+        "mean": 0.00965002269319457,
+        "t": 1.5698887830154062
+      },
+      "industry_lag": {
+        "mean": 0.03454591092150429,
+        "t": 4.578214901372383
+      },
+      "foi_up": {
+        "mean": 0.0279734571861506,
+        "t": 1.3667477795706686
+      },
+      "foi_do": {
+        "mean": 0.06294389501358177,
+        "t": 5.145743892523779
+      },
+      "flat_foi_up": {
+        "mean": -0.9252342308792659,
+        "t": -3.4721296741373964
+      },
+      "flat_foi_do": {
+        "mean": -0.10853655963491064,
+        "t": -1.856279654068569
+      }
+    },
+    "dispersion": {
+      "foi_up": 0.01740578845980984,
+      "flat_foi_up": 0.002005942120802713,
+      "perm_foi_up": 0.02205612434520237,
+      "capw_foi_up": 0.007981564081377148,
+      "foi_do": 0.020613178425491225,
+      "flat_foi_do": 0.004597256521336357,
+      "perm_foi_do": 0.02252740628657844,
+      "capw_foi_do": 0.011013330942858647
+    }
+  },
+  "signal_correlations": {
+    "capw_foi_do": 0.07448330050273669,
+    "capw_foi_up": 0.03823672919707727,
+    "flat_foi_do": 0.1969025528704989,
+    "flat_foi_up": 0.0865241948354166,
+    "foi_do": 1.0,
+    "foi_up": 1.0,
+    "perm_foi_do": 0.0019916875863232922,
+    "perm_foi_up": -0.009411189321990986
+  },
+  "signal_dispersion": {
+    "foi_up": 0.01740578845980984,
+    "flat_foi_up": 0.002005942120802713,
+    "perm_foi_up": 0.02205612434520237,
+    "capw_foi_up": 0.007981564081377148,
+    "foi_do": 0.020613178425491225,
+    "flat_foi_do": 0.004597256521336357,
+    "perm_foi_do": 0.02252740628657844,
+    "capw_foi_do": 0.011013330942858647
+  },
+  "coverage_sensitivity": {
+    "0.0": {
+      "obs": 340525,
+      "foi_up": {
+        "mean": 0.02270323568950563,
+        "t": 1.1499370934525495
+      },
+      "foi_do": {
+        "mean": 0.056060154956999564,
+        "t": 4.858810336692967
+      },
+      "mean": 0.02270323568950563,
+      "t": 1.1499370934525495
+    },
+    "0.1": {
+      "obs": 335632,
+      "foi_up": {
+        "mean": 0.022764601030810103,
+        "t": 1.1369028320158685
+      },
+      "foi_do": {
+        "mean": 0.05607571217033332,
+        "t": 4.837564158212451
+      },
+      "mean": 0.022764601030810103,
+      "t": 1.1369028320158685
+    },
+    "0.25": {
+      "obs": 324334,
+      "foi_up": {
+        "mean": 0.026502607615686853,
+        "t": 1.2713619491662955
+      },
+      "foi_do": {
+        "mean": 0.06462838041310578,
+        "t": 5.329574052852361
+      },
+      "mean": 0.026502607615686853,
+      "t": 1.2713619491662955
+    },
+    "0.5": {
+      "obs": 262113,
+      "foi_up": {
+        "mean": 0.027354235205025376,
+        "t": 1.143479911124042
+      },
+      "foi_do": {
+        "mean": 0.06827511935158995,
+        "t": 4.723351538356809
+      },
+      "mean": 0.027354235205025376,
+      "t": 1.143479911124042
+    },
+    "0.75": {
+      "obs": 55420,
+      "foi_up": {
+        "mean": -0.026343571560432277,
+        "t": -0.41450565972136283
+      },
+      "foi_do": {
+        "mean": 0.041851846286574346,
+        "t": 1.2760674259256732
+      },
+      "mean": -0.026343571560432277,
+      "t": -0.41450565972136283
+    }
+  },
+  "note": "foi_up and foi_do are the coefficients the study is about: the linkage-weighted return of cells in a different country AND a different industry, which is the only part of the network orthogonal to both L0 controls by construction.",
+  "_provenance": {
+    "script": "estimate_l1_given_l0.py",
+    "script_sha256": "2cd3c5df64378298",
+    "written_at": "2026-08-31T16:05:34",
+    "hashed": true,
+    "inputs": {
+      "portfolio_month.csv.gz": {
+        "bytes": 10500415,
+        "mtime": "2026-08-31T14:31:08",
+        "sha256": "040f2e140ec8d217"
+      },
+      "network_signal.csv.gz": {
+        "bytes": 79836388,
+        "mtime": "2026-08-31T14:31:09",
+        "sha256": "e02dbc01e33615f0"
+      }
+    }
+  },
+  "variant": {
+    "country_fe": true,
+    "exclude_country": [
+      "BRA"
+    ]
+  }
+}
